@@ -1,0 +1,17 @@
+﻿Measure,Mean,Median,Quartiles,Maximum
+"Distribution, percentage points","","","",""
+Absolute mixed-edition change,3.91,2.7,1.2–5.5,17.1
+Absolute same-edition change,0.75,0.6,0.2–1.0,3.5
+Difference between the two,3.15,2.0,0.7–4.7,15.3
+Absolute revision for 2019,3.54,2.4,1.2–4.8,17.9
+"Absolute revision compared with the absolute same-edition change, countries (%)","","","",""
+Revision larger,162 (83.9),"","",""
+Equal,5 (2.6),"","",""
+Revision smaller,26 (13.5),"","",""
+"Share with the larger revision, %","","","",""
+Unweighted share of countries,83.9,"","",""
+95% interval of the unweighted share when countries are drawn again within regions (sensitivity),78.8–88.6,"","",""
+Share weighted by live births in 2019,82.4,"","",""
+"P value, two-sided","","","",""
+Exact binomial test against 50%,<0.001,"","",""
+64 sign patterns of the six WHO regions,0.031,"","",""

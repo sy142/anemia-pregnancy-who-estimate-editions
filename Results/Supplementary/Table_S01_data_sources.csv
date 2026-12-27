@@ -1,0 +1,18 @@
+﻿Source or analysis,Content or calculation,Years,Countries,Remarks
+Data sources,"","","",""
+"WHO Global Health Observatory, 2021 edition of the anemia estimates","Prevalence of anemia in pregnant and non-pregnant women aged 15–49 years, with 95% uncertainty intervals",2000–2019,195,"Includes Nicaragua and the occupied Palestinian territory, including east Jerusalem"
+"WHO data platform, 2025 edition of the anemia estimates","Prevalence of anemia in pregnant, non-pregnant, and all women aged 15–49 years, with 95% uncertainty intervals",2000–2023,194,"193 countries and the occupied Palestinian territory, including east Jerusalem. Four values for all women (United States of America, 2012–2014; Republic of Korea, 2023) were read from the second file of the same edition"
+"WHO, The global prevalence of anaemia in 2011 (published in 2015), Table A3.3","Prevalence of anemia in pregnant women, whole percentages",2011,185,Includes Nicaragua and Sudan (former)
+"World Bank, World Development Indicators archive, version of December 2024","Prevalence of anemia in all women aged 15–49 years, 2021 edition","2012, 2019",189,"No value for Cook Islands, Niue, Poland, and Türkiye"
+WHO input data for the 2021 edition,"Survey records by country, year, administrative level, and pregnancy status",1993–2020,124,Read from the copy in the Internet Archive. Records for children were not used. Three countries or areas are outside the 193 countries
+WHO input data for the 2025 edition,"Survey records by country, year, administrative level, pregnancy status, and device",1993–2024,122,Three countries or areas are outside the 193 countries
+"United Nations, World Population Prospects 2024",Live births,"2011, 2019",193,"137,941,446 live births in 2019. The file comes from Our World in Data"
+"The DHS Program, STATcompiler data service","Percentage of women by number of days of use of iron-containing supplements during the latest pregnancy, by wealth quintile",2015–2023,46,Latest survey that ended in 2015–2023 in each country
+Analyses,"","","",""
+Primary model,"Mixed-edition and same-edition change, start years 2000–2019",2000–2023,193,3860 pairs
+Three calculations in the same pairs,"Mixed editions, 2025 edition, and 2021 edition, start years 2000–2015",2000–2019,193,3088 pairs
+Change of edition from 2019 to 2023,"Size, direction, and 40% class","2019, 2023",193,"Nicaragua is absent from the 2025 edition. The occupied Palestinian territory, including east Jerusalem, enters one sensitivity analysis"
+Previous change of edition,2015 report and 2021 edition,"2011, 2015",183,"Not in the 2015 report: Cook Islands, Monaco, Nauru, Niue, Palau, Saint Kitts and Nevis, San Marino, South Sudan, Sudan, and Tuvalu"
+Progress from the 2012 baseline,All women aged 15–49 years,"2012, 2023",189,"Cook Islands, Niue, Poland, and Türkiye have no value for the 2021 edition in the archive"
+Survey records and revision,"Revision for 2019 by survey records, by difference between the two input lists, and by WHO region","2019, 2023",193,"In the 2025 input list, 74 countries have no record for women, and 92 have no national record for pregnant women"
+Use of iron-containing supplements,"At least 90 and at least 180 days, by wealth quintile",2015–2023,46,"At least 50 women in the poorest and in the richest quintile. 128 of the 193 countries have no survey with these data, and in 19 the latest one ended before 2015. In 42 of the 46 countries the survey interviewed all women, and in Afghanistan, Bangladesh, Jordan, and Pakistan it interviewed ever-married women"

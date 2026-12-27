@@ -1,0 +1,186 @@
+name_2015,est,lo,hi,class,iso3
+Afghanistan,44,24,66,Severe,AFG
+Albania,22,14,32,Moderate,ALB
+Algeria,31,15,57,Moderate,DZA
+Andorra,24,11,45,Moderate,AND
+Angola,47,29,63,Severe,AGO
+Antigua and Barbuda,29,11,57,Moderate,ATG
+Argentina,28,10,55,Moderate,ARG
+Armenia,28,14,50,Moderate,ARM
+Australia,25,11,47,Moderate,AUS
+Austria,25,13,45,Moderate,AUT
+Azerbaijan,31,18,48,Moderate,AZE
+Bahamas,29,12,55,Moderate,BHS
+Bahrain,34,17,59,Moderate,BHR
+Bangladesh,48,37,58,Severe,BGD
+Barbados,28,11,54,Moderate,BRB
+Belarus,24,10,49,Moderate,BLR
+Belgium,24,12,45,Moderate,BEL
+Belize,27,11,51,Moderate,BLZ
+Benin,63,53,71,Severe,BEN
+Bhutan,46,25,67,Severe,BTN
+Bolivia (Plurinational State of),38,24,54,Moderate,BOL
+Bosnia and Herzegovina,27,11,52,Moderate,BIH
+Botswana,32,13,57,Moderate,BWA
+Brazil,32,11,62,Moderate,BRA
+Brunei Darussalam,28,15,52,Moderate,BRN
+Bulgaria,26,12,50,Moderate,BGR
+Burkina Faso,58,49,65,Severe,BFA
+Burundi,30,21,45,Moderate,BDI
+Cabo Verde,42,21,65,Severe,CPV
+Cambodia,51,41,61,Severe,KHM
+Cameroon,49,41,58,Severe,CMR
+Canada,23,11,42,Moderate,CAN
+Central African Republic,51,31,67,Severe,CAF
+Chad,51,29,69,Severe,TCD
+Chile,25,6,54,Moderate,CHL
+China,22,10,40,Moderate,CHN
+Colombia,30,16,48,Moderate,COL
+Comoros,35,18,58,Moderate,COM
+Congo,59,49,69,Severe,COG
+Costa Rica,26,10,51,Moderate,CRI
+Croatia,26,12,50,Moderate,HRV
+Cuba,28,11,52,Moderate,CUB
+Cyprus,31,18,57,Moderate,CYP
+Czech Republic,24,11,46,Moderate,CZE
+Côte d’Ivoire,57,41,69,Severe,CIV
+Democratic People’s Republic of Korea,27,14,47,Moderate,PRK
+Democratic Republic of the Congo,49,34,63,Severe,COD
+Denmark,24,12,45,Moderate,DNK
+Djibouti,32,14,55,Moderate,DJI
+Dominica,32,12,59,Moderate,DMA
+Dominican Republic,32,14,58,Moderate,DOM
+Ecuador,29,12,54,Moderate,ECU
+Egypt,30,18,48,Moderate,EGY
+El Salvador,28,12,52,Moderate,SLV
+Equatorial Guinea,53,38,67,Severe,GNQ
+Eritrea,36,19,59,Moderate,ERI
+Estonia,26,12,49,Moderate,EST
+Ethiopia,23,18,31,Moderate,ETH
+Fiji,35,18,58,Moderate,FJI
+Finland,24,11,46,Moderate,FIN
+France,25,13,47,Moderate,FRA
+Gabon,60,42,71,Severe,GAB
+Gambia,56,29,72,Severe,GMB
+Georgia,25,13,43,Moderate,GEO
+Germany,24,12,45,Moderate,DEU
+Ghana,62,51,70,Severe,GHA
+Greece,27,15,51,Moderate,GRC
+Grenada,31,13,56,Moderate,GRD
+Guatemala,30,15,54,Moderate,GTM
+Guinea,61,52,68,Severe,GIN
+Guinea-Bissau,49,27,68,Severe,GNB
+Guyana,30,21,42,Moderate,GUY
+Haiti,48,35,59,Severe,HTI
+Honduras,22,10,38,Moderate,HND
+Hungary,25,11,49,Moderate,HUN
+Iceland,23,11,46,Moderate,ISL
+India,54,37,67,Severe,IND
+Indonesia,30,17,51,Moderate,IDN
+Iran (Islamic Republic of),26,13,46,Moderate,IRN
+Iraq,31,14,56,Moderate,IRQ
+Ireland,24,12,46,Moderate,IRL
+Israel,24,11,47,Moderate,ISR
+Italy,26,14,48,Moderate,ITA
+Jamaica,30,12,55,Moderate,JAM
+Japan,31,19,52,Moderate,JPN
+Jordan,27,19,37,Moderate,JOR
+Kazakhstan,27,14,48,Moderate,KAZ
+Kenya,36,11,62,Moderate,KEN
+Kiribati,29,10,57,Moderate,KIR
+Kuwait,25,10,48,Moderate,KWT
+Kyrgyzstan,30,16,50,Moderate,KGZ
+Lao People’s Democratic Republic,36,21,57,Moderate,LAO
+Latvia,25,11,49,Moderate,LVA
+Lebanon,27,13,49,Moderate,LBN
+Lesotho,31,21,43,Moderate,LSO
+Liberia,53,33,69,Severe,LBR
+Libya,28,12,54,Moderate,LBY
+Lithuania,25,11,49,Moderate,LTU
+Luxembourg,24,12,45,Moderate,LUX
+Madagascar,33,24,45,Moderate,MDG
+Malawi,37,28,47,Moderate,MWI
+Malaysia,27,10,52,Moderate,MYS
+Maldives,39,21,63,Moderate,MDV
+Mali,61,48,70,Severe,MLI
+Malta,24,12,43,Moderate,MLT
+Marshall Islands,28,9,57,Moderate,MHL
+Mauritania,44,22,66,Severe,MRT
+Mauritius,30,14,53,Moderate,MUS
+Mexico,21,13,31,Moderate,MEX
+Micronesia (Federated States of),27,8,56,Moderate,FSM
+Mongolia,25,9,50,Moderate,MNG
+Montenegro,26,11,51,Moderate,MNE
+Morocco,32,17,53,Moderate,MAR
+Mozambique,48,37,59,Severe,MOZ
+Myanmar,33,18,56,Moderate,MMR
+Namibia,34,14,61,Moderate,NAM
+Nepal,44,33,56,Severe,NPL
+Netherlands,25,12,46,Moderate,NLD
+New Zealand,23,11,44,Moderate,NZL
+Nicaragua,20,6,44,Moderate,NIC
+Niger,57,48,66,Severe,NER
+Nigeria,58,36,71,Severe,NGA
+Norway,24,11,47,Moderate,NOR
+Oman,34,18,57,Moderate,OMN
+Pakistan,50,41,58,Severe,PAK
+Panama,28,13,49,Moderate,PAN
+Papua New Guinea,37,16,63,Moderate,PNG
+Paraguay,31,12,61,Moderate,PRY
+Peru,23,18,29,Moderate,PER
+Philippines,32,18,51,Moderate,PHL
+Poland,25,11,49,Moderate,POL
+Portugal,26,13,47,Moderate,PRT
+Qatar,28,12,53,Moderate,QAT
+Republic of Korea,25,19,34,Moderate,KOR
+Republic of Moldova,28,16,45,Moderate,MDA
+Romania,26,11,50,Moderate,ROU
+Russian Federation,23,8,46,Moderate,RUS
+Rwanda,19,14,26,Mild,RWA
+Saint Lucia,32,14,57,Moderate,LCA
+Saint Vincent and the Grenadines,30,13,55,Moderate,VCT
+Samoa,26,8,53,Moderate,WSM
+Sao Tome and Principe,47,34,61,Severe,STP
+Saudi Arabia,40,19,66,Severe,SAU
+Senegal,63,56,69,Severe,SEN
+Serbia,27,13,50,Moderate,SRB
+Seychelles,26,9,50,Moderate,SYC
+Sierra Leone,45,31,61,Severe,SLE
+Singapore,28,14,54,Moderate,SGP
+Slovakia,25,10,49,Moderate,SVK
+Slovenia,25,11,48,Moderate,SVN
+Solomon Islands,33,13,60,Moderate,SLB
+Somalia,45,32,60,Severe,SOM
+South Africa,30,13,54,Moderate,ZAF
+Spain,25,12,47,Moderate,ESP
+Sri Lanka,25,15,42,Moderate,LKA
+Sudan (former)b,34,18,56,Moderate,former_Sudan
+Suriname,31,13,56,Moderate,SUR
+Swaziland,31,17,50,Moderate,SWZ
+Sweden,24,13,44,Moderate,SWE
+Switzerland,26,13,48,Moderate,CHE
+Syrian Arab Republic,30,13,56,Moderate,SYR
+Tajikistan,28,15,49,Moderate,TJK
+Thailand,30,12,66,Moderate,THA
+The former Yugoslav Republic of Macedonia,26,14,47,Moderate,MKD
+Timor-Leste,24,16,35,Moderate,TLS
+Togo,58,37,72,Severe,TGO
+Tonga,26,7,57,Moderate,TON
+Trinidad and Tobago,30,12,56,Moderate,TTO
+Tunisia,29,12,54,Moderate,TUN
+Turkey,28,12,53,Moderate,TUR
+Turkmenistan,29,13,54,Moderate,TKM
+Uganda,34,27,45,Moderate,UGA
+Ukraine,24,10,47,Moderate,UKR
+United Arab Emirates,26,11,51,Moderate,ARE
+United Kingdom of Great Britain and Northern Ireland,23,15,38,Moderate,GBR
+United Republic of Tanzania,51,40,59,Severe,TZA
+United States of America,17,11,21,Mild,USA
+Uruguay,29,9,58,Moderate,URY
+Uzbekistan,35,19,61,Moderate,UZB
+Vanuatu,27,13,47,Moderate,VUT
+Venezuela (Bolivarian Republic of),27,11,52,Moderate,VEN
+Viet Nam,23,12,39,Moderate,VNM
+Yemen,36,17,62,Moderate,YEM
+Zambia,36,19,56,Moderate,ZMB
+Zimbabwe,34,25,46,Moderate,ZWE

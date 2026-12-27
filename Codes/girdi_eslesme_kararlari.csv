@@ -1,0 +1,81 @@
+iso3,rows_2021,rows_2025,decision,reason
+ARG,22,11;12,same,"ENNyS 2004–2005 in both lists. The 2021 list codes all women (n = 5322), and the 2025 list splits into non-pregnant and pregnant women (n = 4363 and 1292)"
+AZE,,20,only_2025,"1996 Health and Nutrition Survey of displaced and resident population (Branca, CDC); no 1996 survey in the 2021 list"
+BRA,83,54;55,same,Both lists cite PNDS 2006; sample 5669 vs 5667; years coded 2006 vs 2006–2007; the 2025 list adds the pregnant row
+BRN,87,,only_2021,National Nutritional Status Survey 1997. The 2025 list has only the surveys of 1995 and 2010–2011
+BTN,65,,only_2021,2002 anemia survey (n = 1799); the 2025 list has only the 2015 survey
+CAN,145,87,same,"Both lists cite Canadian Health Measures Survey cycle 2, 2009–2011, mean 135.0; the 2021 list codes all women, the 2025 list non-pregnant"
+CAN,,85;86,only_2025,"CHMS cycle 1, 2007–2009; the 2021 list has only cycle 2"
+CAN,,88;89,only_2025,CHMS round 2012–2013; the 2021 list has only cycle 2 (2009–2011)
+CAN,,90;91,only_2025,"CHMS cycle 4, 2014–2015; not in the 2021 list"
+CAN,,92;93,only_2025,CHMS round 2016–2017; not in the 2021 list
+CAN,,94;95,only_2025,"CHMS cycle 6, 2018–2019; not in the 2021 list"
+CHN,160;161,102;103,same,"China Health and Nutrition Survey 2009; identical sample sizes (2179, 62) and means (130.7, 123.0); only the level code differs (Subnational vs National)"
+CHN,165;166,107;108,same,Same National Bureau of Statistics personal communication 2021; identical means 139.8 and 125.6; years coded 2015 vs 2015–2016
+CHN,167,109,same,Same National Bureau of Statistics personal communication 2021; identical mean 133.4; years coded 2018 vs 2018–2019
+ECU,211,136;137,same,"Both lists hold ENSANUT-ECU 2012, means 128.5 vs 128.4; the 2025 list adds the pregnant row of the same survey"
+ECU,,138;139,only_2025,ENDI first round 2022–2023; the 2021 list has only ENSANUT 2012
+ECU,,140;141,only_2025,ENDI second round 2023–2024; the 2021 list has only ENSANUT 2012
+ETH,238,157,unclear,"Same country, years, population, and level, but the 2021 list cites a folate study in nine regions (n = 970, mean 115.0) and the 2025 list cites the Ethiopia 2005 DHS (n = 1135, mean 129.0). The files do not show whether this is one survey. The match by key is kept"
+ETH,,165;166,only_2025,Ethiopia 2019 Anemia etiology study (subnational); the 2021 list has no survey after 2016
+GBR,958,634,same,"Same years, sample size (239), and age range. The 2021 list names the National Diet and Nutrition Survey. The reference in the 2025 list is the Health Survey for England 2001, which is a separate row with n = 390"
+GBR,963,639,same,"NDNS rolling program 2008–2012 in both lists. The 2021 list has all women aged 19–64 years (n = 778, mean 132.0), and the 2025 list has non-pregnant women aged 15–49 years (n = 662, mean 131.5)"
+GBR,,640,only_2025,NDNS 2012–2014 round. The NDNS row of the 2021 list ends in 2012
+GBR,,641,only_2025,NDNS 2014–2016 round; not in the 2021 list
+GBR,,643,only_2025,NDNS 2016–2019 round; not in the 2021 list
+GTM,297;298,,only_2021,"RHS Guatemala 2008–2009 (n = 15,089 and 1046). The rows for 2009–2010 in the 2025 list are the micronutrient survey ENMICRON, which is matched with rows 300 and 301 of the 2021 list"
+GTM,,210;211,only_2025,"SIVESNU 2017–2018 round; the 2021 list has SIVESNU 2013, 2015, 2016 and 2018–2019 only"
+HND,354,236;237,same,"Same reference, ENESF 2001; the 2025 list has a larger sample (12,767 vs 3589) and adds the pregnant row of the same survey"
+IDN,381,,only_2021,"IFLS 4, 2008; the 2025 list has IFLS 2, 3 and 5 only"
+IDN,384;385,,only_2021,RISKESDAS 2013; no RISKESDAS row in the 2025 list
+IDN,389,,only_2021,RISKESDAS 2018; no RISKESDAS row in the 2025 list
+IND,365,244,same,"Same references (Agarwal 2005, 2006), same years 2001–2003, subnational; the 2021 list holds pregnant women (n = 1148), the 2025 list all women (n = 1751), consistent with the paper on pregnant and lactating women"
+IND,374;375,249;250,partial,"NFHS-5: the 2021 list holds phase 1 only (22 states and union territories, 2019–2020, subnational), and the 2025 list holds the national sample of 2019–2021. The national record is counted as added"
+IRN,393,256;257,same,"Iran micronutrient survey 2001; pregnant row identical (n = 4365, mean 117.8); row 256 of the 2025 list is the non-pregnant row with the same reference as row 257 of the 2025 list"
+JOR,,294,only_2025,Jordan National Micronutrient and Nutritional Survey 2019; the 2021 list ends with DHS 2017–2018
+JOR,,295;296,only_2025,Jordan Population and Family Health Survey 2023; the 2021 list ends with DHS 2017–2018
+JPN,,282,only_2025,National Health and Nutrition Survey 2019; the 2021 list ends with the 2018 round
+KOR,,533;534,only_2025,KNHANES 2019; the 2021 list ends with 2018
+KOR,,535;536,only_2025,KNHANES 2020; the 2021 list ends with 2018
+KOR,,537;538,only_2025,KNHANES 2021; the 2021 list ends with 2018
+KOR,,539;540,only_2025,KNHANES 2022; the 2021 list ends with 2018
+LKA,877;878,585,same,"Mudalige and Nestel 1994–1995; non-pregnant row identical (n = 1267, mean 120.0); row 878 of the 2021 list is the pregnant row of the same survey, which the 2025 list does not hold"
+LKA,883;884,,only_2021,Sri Lanka Demographic and Health Survey 2006/07; no 2006–2007 survey in the 2025 list
+LKA,,589,only_2025,National Nutrition and Micronutrient Survey of Pregnant Women 2015; not in the 2021 list
+LKA,,590;591,only_2025,National Nutrition and Micronutrient Survey 2022; not in the 2021 list
+MNG,577,379;380,same,"Fifth National Nutrition Survey in both lists, coded 2016–2017 in the 2021 list and 2016 in the 2025 list. The 2025 list adds the non-pregnant row"
+MNG,570,,only_2021,"2001 dzud survey, subnational; the 2025 list has only the 2016 survey"
+MNG,572,,only_2021,Third National Nutrition Survey 2004; the 2025 list has only the 2016 survey
+MNG,574;575,,only_2021,Fourth National Nutrition Survey 2010; the 2025 list has only the 2016 survey
+MYS,524,,only_2021,"2016 survey of pregnant women (n = 2236, country consultation); the 2025 list has 2005, 2015 and 2019 only"
+MYS,,344,only_2025,"2005 survey of pregnant women (Haniff, n = 1072); the 2021 list starts in 2015"
+OMN,657,420;421,same,"National Health Survey 2000, same reference; pregnant n = 375 in both; the 2025 list adds the non-pregnant row"
+OMN,662;663,425,same,"Oman National Nutrition Survey 2017 in both lists. The 2021 list splits non-pregnant and pregnant women (n = 3942 and 345), and the 2025 list codes all women (n = 4122)"
+OMN,,423;424,only_2025,Oman World Health Survey 2008; not in the 2021 list
+PAK,671,430;431,same,"National Nutrition Survey 2018; the 2021 list cites the key findings report as all women, the 2025 list splits by pregnancy and codes the years 2018–2019"
+PAN,673,432;433,same,"Same reference (vitamin A and anemia survey 1999) and same n = 1523; the 2021 list codes all women, the 2025 list non-pregnant plus a pregnant row"
+PAN,675,434;435,same,"ENSPA 2019 in both lists. The 2021 list codes all women, and the 2025 list splits by pregnancy. The sample size in the 2021 list (130,493) is far above that in the 2025 list (2438 and 112)"
+PER,695;696,448,same,"National hemoglobin monitoring 2003. 2671 non-pregnant and 119 pregnant women give 2790, the sample size of the row for all women in the 2025 list"
+PER,733;735,476;477,same,"Both lists cite ENDES 2018 (INEI, published 2019); the 2021 list codes the years 2017–2018, the 2025 list 2018. ENDES 2017 is paired separately"
+PER,695,446,key_match_wrong,"Sample size 2671 in the 2021 list and 14,330 in the 2025 list. The row of the 2021 list belongs to row 448 of the 2025 list, so row 446 is counted as added"
+PER,696,447,key_match_wrong,"Sample size 119 in the 2021 list and 858 in the 2025 list. The row of the 2021 list belongs to row 448 of the 2025 list, so row 447 is counted as added"
+PER,,456;459,only_2025,"2007–2010, n = 2230 and 223. No row of the 2021 list has these sample sizes and means. The reference names the Peru 2009 DHS, which is matched separately (n = 21,244 and 1026)"
+PER,,480;481,only_2025,ENDES 2020; the 2021 list ends with ENDES 2019
+PER,,482;483,only_2025,ENDES 2021; the 2021 list ends with ENDES 2019
+PER,,484;485,only_2025,2022 round of ENDES (reference text names the 2021 report); the 2021 list ends with ENDES 2019
+PER,,486;487,only_2025,ENDES 2023; the 2021 list ends with ENDES 2019
+PHL,741,488;489,same,"Same references (5th National Nutrition Survey 1998); the 2021 list codes all women n = 2990, the 2025 list non-pregnant n = 2960 plus a pregnant row"
+PHL,743,490,same,"Same references (Sixth National Nutrition Survey 2003); the 2021 list holds pregnant women (n = 584), the 2025 list codes all women (n = 1772)"
+PHL,,499;500,only_2025,2023 National Nutrition Survey (2023–2024); the 2021 list ends with 2019–2020
+RWA,796,,only_2021,"National Nutrition Survey 1996 (pregnant, n = 161); the 2025 list starts with DHS 2008"
+SEN,,567;568,only_2025,2018 nutrition survey of the food fortification program (COSFAM); the 2021 list ends with DHS 2017
+THA,907,600;601,same,"Fifth National Food and Nutrition Survey 2003, same reference, n = 880, mean 129.0, and age 15–44 in both lists. The 2025 list codes the row as non-pregnant and adds a pregnant row"
+THA,908,601,key_match_wrong,"The row of the 2021 list is the third Thailand Health Examination Survey 2003 (n = 1800), and the row of the 2025 list is the Fifth National Food and Nutrition Survey 2003 (n = 880). The first has no counterpart in the 2025 list"
+THA,905,,only_2021,"Thailand NHES 2, 1997 (n = 1405); no 1997 survey in the 2025 list"
+TJK,896,,only_2021,Micronutrient Status Survey 2009 (n = 2138); the 2025 list has 2003 and DHS 2017 only
+TJK,898,,only_2021,National Micronutrient Status Survey 2016 (n = 2125); the 2025 list has 2003 and DHS 2017 only
+TLS,919,606;607,same,"Food and Nutrition Survey 2013, same reference. The 2021 list has n = 8147 at age 14–60, and the 2025 list has n = 7784 at age 15–49 and a pregnant row"
+TLS,913;914,,only_2021,Timor-Leste 2003 Demographic and Health Survey; the 2025 list starts with DHS 2009–2010
+UZB,1014;1015,677,same,"Uzbekistan Nutrition Survey 2017; n = 2207 vs 2206 and mean 128.2 in both; row 1015 of the 2021 list is the pregnant row of the same survey, which the 2025 list does not hold"
+ZMB,1041;1042,683,same,"Same reference (Luo, national baseline survey 1998); the 2021 list splits by pregnancy, the 2025 list codes all women"
+ZMB,,687,only_2025,Food Consumption and Micronutrient Status Survey 2023; the 2021 list ends with DHS 2018

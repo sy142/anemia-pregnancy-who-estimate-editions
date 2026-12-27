@@ -1,0 +1,26 @@
+file,bytes,sha256,address,accessed
+DHS/IDK/IDK_1.json,3361724,963f31e7de9fa3879a3335c89f9afd2bd5765b9b61b7df1c94e6e92c97510791,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_IDK&breakdown=all&f=json&perpage=5000&page=1,2026-12-26
+DHS/IDK/IDK_2.json,3358464,6b55df11a434d02387899735300dfb63e53dc851ba6de3863145a34c1242e5fa,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_IDK&breakdown=all&f=json&perpage=5000&page=2,2026-12-26
+DHS/IDK/IDK_3.json,3353765,7dfc13121dd51a086c615c9e7a69d5577c390c1ad8aca7402d1c906cb16fdc35,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_IDK&breakdown=all&f=json&perpage=5000&page=3,2026-12-26
+DHS/IDK/IDK_4.json,1504916,6157540e1289b8afd932b5162150703bba71f11cc1210f92502c9d684a30f79e,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_IDK&breakdown=all&f=json&perpage=5000&page=4,2026-12-26
+DHS/Refah/B99_1.json,3330097,89cacd635a4c7eb550ada4c188fea6589e82f715358db3740b8ae9408a851731,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_B99&breakdown=all&f=json&perpage=5000&page=1,2026-12-26
+DHS/Refah/B99_2.json,3326977,70f427bc69658fc06a3ddf4a034270089d0c806f29f2d87cce3db45d88debf32,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_B99&breakdown=all&f=json&perpage=5000&page=2,2026-12-26
+DHS/Refah/B99_3.json,3321484,d6afbb9531790d2a57ca3911557b9c50a1e18c655898cb75059690c4a0e98d6c,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_B99&breakdown=all&f=json&perpage=5000&page=3,2026-12-26
+DHS/Refah/B99_4.json,1557806,ce891659beffae3eaa26f559472b29747970273ac7009e7fbf2de42b0044d945,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_B99&breakdown=all&f=json&perpage=5000&page=4,2026-12-26
+DHS/Refah/M18_1.json,3318312,4bf46fe982dbbec739d2fefd6e8441ec45067068691272197ebd02328ac2601c,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_M18&breakdown=all&f=json&perpage=5000&page=1,2026-12-26
+DHS/Refah/M18_2.json,3315214,836f82838e0fec9992539d1c97930a446ad414bd4de7335e04d480290418381d,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_M18&breakdown=all&f=json&perpage=5000&page=2,2026-12-26
+DHS/Refah/M18_3.json,3309640,9147aff720a37ed75735c51980b6ab8e2a26f9349578675f89779f536eac1e8a,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_M18&breakdown=all&f=json&perpage=5000&page=3,2026-12-26
+DHS/Refah/M18_4.json,1474028,d104cbabd9f96043e6497d05a0fb9d6e6c9594d3efc3238d09f99bab72cce5ce,https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_M18&breakdown=all&f=json&perpage=5000&page=4,2026-12-26
+DHS/countries.json,29051,c46114c9fcefe061eb114f32db3b001b5e54e842a8de8559631039764553fdd1,https://api.dhsprogram.com/rest/dhs/countries?f=json&perpage=500,2026-12-26
+DHS/iron.json,2180912,9611c5d81c79ab5c14cf00bdec8c30a9cecaf375faa06b8fcc1300b328e7a107,"https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ICSP_W_TNI,RH_ICSP_W_L60,RH_ICSP_W_B69,RH_ICSP_W_B99,RH_ICSP_W_M18,RH_ICSP_W_IDK,RH_ANCC_W_IRN&breakdown=national&f=json&perpage=10000",2026-12-26
+DHS/surveys.json,312331,eaaddb83815462dbaebb03200b2697919674e43e62ffc5e3744666757bc335f7,https://api.dhsprogram.com/rest/dhs/surveys?f=json&perpage=2000,2026-12-26
+UN_WPP.csv,511247,ef738f5fba1d6e156f69ef2930c3b519e8a8c6a141e7aa60d87eea33af187a71,https://ourworldindata.org/grapher/annual-number-of-births-by-world-region.csv,2026-12-26
+WDI_202412_allwomen.json,187026,93e7472392c275ce657795e06cf9aced49f66db12c8b51c279f42640f05f643e,https://api.worldbank.org/v2/sources/57/country/all/series/SH.ANM.ALLW.ZS/time/YR2012;YR2019/version/202412/data?format=json&per_page=1000,2026-12-26
+WHO15.pdf,990057,2e6becd499f53f3d28c414add298e9ac88181f338d610827cea884f8bcd8fb2c,https://ffinetwork.org/wp-content/uploads/2025/08/9789241564960_eng.pdf,2026-12-26
+WHO15_A33.txt,29613,7a4a231c75facb87d1ac09f57012e2b881f1712ea1f318dd7f4782762f9c3007,Text of Table A3.3 in WHO15.pdf,2026-12-26
+WHO21_a.json,11674055,2aa2e88ed0d79c019e527f537a6f3aa3edd070b065340ffd468d42b7d3967a58,https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,2026-12-26
+WHO21_input.xlsx,248672,763fa6813dc62bb0242fd33697b33f6def5a5001bda66ed765b7c1c7d9809678,https://web.archive.org/web/20220227204422id_/https://cdn.who.int/media/docs/default-source/anaemia-in-women-and-children/anaemia-estimates_inputdata_final.xlsx?sfvrsn=d1d1d291_3,2026-12-27
+WHO21_n.json,12967400,ea3a7db6250af13ef3b0062fbd78f7a4e0ea581f0e9fc087eb0cd14e118e52b1,https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_NONPREGNANT_PREV,2026-12-26
+WHO21_p.json,12912050,e240f1223c411697517b412155dfd643e479718ec791906e5c3b69ff82a6f288,https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_PREGNANT_PREV,2026-12-26
+WHO25.csv,4201806,b8b5800c398ddaff0dcf6e721fdd4c9e246232928406895f21fc14bcee4297cc,https://srhdpeuwpubsa.blob.core.windows.net/whdh/DATADOT/INDICATOR/8D58801_ALL_LATEST.csv,2026-12-26
+WHO25_input.xlsx,132693,f419c376c56c096b688651c3c22883c2fc4a449b5121e355f21a9e467b2dbb6f,https://cdn.who.int/media/docs/default-source/anaemia/anaemia-estimates/anaemia-estimates-input-data.xlsx?sfvrsn=1e1d22b8_5,2026-12-26

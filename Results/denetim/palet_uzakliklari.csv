@@ -1,0 +1,6 @@
+color_1,color_2,code_1,code_2,normal,deuteranopia,protanopia,tritanopia,lightness_difference
+mixed,ed2025,#CC3A08,#4733B8,63.5,60.9,54.1,63.9,14.6
+mixed,ed2021,#CC3A08,#14A697,59.3,33.4,33.9,66.5,14.5
+ed2025,ed2021,#4733B8,#14A697,48.7,38.0,45.0,32.0,29.2
+mixed,sakin,#CC3A08,#8C80D6,54.2,52.2,52.8,52.9,11.1
+poorest,richest,#D99100,#A3246E,49.0,45.2,55.5,28.6,27.6

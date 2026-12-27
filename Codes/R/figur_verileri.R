@@ -1,0 +1,10 @@
+yz <- function(d, ad) fwrite(d, file.path(FIG, paste0(ad, ".csv")))
+yz(dunya[status == "p", .(edition, year, value = v / 10, low = lo / 10, high = hi / 10)], "figure1_world")
+yz(A2[calc != "difference", .(calculation = calc, year, mean, low = lo, high = hi)], "figure1_start_years")
+yz(c19[, .(iso3, country, region, same_change = T / 10, mixed_change = G / 10, opposite = G * T < 0, revision = R / 10)], "figure2_countries")
+yz(B2[limit %in% c(0, 0.5, 1), .(limit, mixed = m, same = s, n)], "figure2_flows")
+yz(d1[, .(iso3, country, region, relative_mixed = goreli_mix, relative_same = goreli_same, baseline_2021 = O / 10, baseline_2025 = N / 10, value_2023 = L / 10)], "figure3_countries")
+yz(dw[, .(iso3, relative_mixed = goreli_mix, relative_same = goreli_same)], "figure3_world")
+yz(data.table(measure = rep(c("decline", "decline10"), each = 3), calculation = rep(c("mixed", "same", "both"), 2),
+              n = c(d1[, sum(azal_mix)], d1[, sum(azal_same)], d1[, sum(azal_mix & azal_same)], d1[, sum(on_mix)], d1[, sum(on_same)], d1[, sum(on_mix & on_same)])), "figure3_counts")
+yz(f1[, .(iso3, country, survey = yil, national90 = u90, poorest90 = q90_1, richest90 = q90_5, gap90 = fark90, national180 = u180, poorest180 = q180_1, richest180 = q180_5, gap180 = fark180)], "figure4_supplements")

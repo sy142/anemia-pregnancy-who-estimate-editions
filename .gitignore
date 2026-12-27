@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.Rhistory
+R_Data ve Python Data/ham_kopya/
+R_Data ve Python Data/turetilmis/*.rds
+Results/**/*.docx
+Results/log/
+Figures/*.tiff
+Figures/tasarim_adaylari/

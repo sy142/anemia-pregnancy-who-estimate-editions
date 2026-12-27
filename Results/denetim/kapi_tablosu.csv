@@ -1,0 +1,245 @@
+gate,key,expected,tolerance,result,difference,match
+Countries,DATA.countries,193,0,193,0,TRUE
+Pairs,A0.pairs,3860,0,3860,0,TRUE
+Mean absolute change; mixed editions,A0.mean_1,3.4284,0.00005,3.42839378238342,-0.00000621761657981779,TRUE
+Mean absolute change; same edition,A0.mean_0,1.1455,0.00005,1.14546632124352,-0.0000336787564767516,TRUE
+Beta,A0.beta,2.2829,0.00005,2.2829274611399,0.0000274611398958236,TRUE
+Median difference,A0.median_difference,1.3,0.00001,1.3,-0.000000000000000222044604925031,TRUE
+Standard error; country clusters,A0.se_country,0.2233,0.00005,0.22334289938706,0.0000428993870602579,TRUE
+Standard error; region clusters,A0.se_region,0.7554,0.00005,0.755407089806646,0.00000708980664598791,TRUE
+Ratio of means,A0.ratio,2.993,0.0005,2.99301142146331,0.0000114214633049059,TRUE
+Common pairs,A1.mixed_vs_2025.pairs,3088,0,3088,0,TRUE
+Common pairs; mixed,A1.mixed_vs_2025.mean_1,3.3383,0.00005,3.33834196891192,0.0000419689119168787,TRUE
+Common pairs; within 2025 edition,A1.mixed_vs_2025.mean_0,1.2472,0.00005,1.24721502590674,0.0000150259067357439,TRUE
+Common pairs; within 2021 edition,A1.within2021_vs_2025.mean_1,0.9859,0.00005,0.985880829015544,-0.0000191709844561405,TRUE
+Common pairs; mixed minus 2025,A1.mixed_vs_2025.beta,2.0911,0.00005,2.09112694300518,0.0000269430051824671,TRUE
+Common pairs; 2021 minus 2025,A1.within2021_vs_2025.beta,-0.2613,0.00005,-0.261334196891192,-0.0000341968911918844,TRUE
+Start 2019; mixed,B1.mean_1,3.9052,0.00005,3.90518134715026,-0.0000186528497407856,TRUE
+Start 2019; same edition,B1.mean_0,0.7528,0.00005,0.752849740932643,0.0000497409326424281,TRUE
+Start 2019; difference,B1.beta,3.1523,0.00005,3.15233160621762,0.0000316062176177745,TRUE
+Start 2019; larger,B1.positive.n,165,0,165,0,TRUE
+Start 2019; smaller,B1.negative.n,25,0,25,0,TRUE
+Start 2019; equal,B1.zero.n,3,0,3,0,TRUE
+H1 larger,B1.H1.larger.n,162,0,162,0,TRUE
+H1 equal,B1.H1.equal.n,5,0,5,0,TRUE
+H1 smaller,B1.H1.smaller.n,26,0,26,0,TRUE
+Mixed decline,B2.mixed_decline.n,106,0,106,0,TRUE
+Mixed increase,B2.mixed_increase.n,84,0,84,0,TRUE
+Mixed no change,B2.mixed_no_change.n,3,0,3,0,TRUE
+Mixed decline; increase in same edition,B2.mixed_decline_same_increase.n,44,0,44,0,TRUE
+Mixed decline; no change in same edition,B2.mixed_decline_same_no_change.n,4,0,4,0,TRUE
+Mixed increase; decline in same edition,B2.mixed_increase_same_decline.n,6,0,6,0,TRUE
+Mixed increase; no change in same edition,B2.mixed_increase_same_no_change.n,2,0,2,0,TRUE
+Opposite direction,B2.opposite.n,50,0,50,0,TRUE
+Opposite direction; both over 0.5 points,B2.limit_0_5.opposite.n,11,0,11,0,TRUE
+Decline of at least 1 point; mixed,B2.limit_1.mixed_decline.n,84,0,84,0,TRUE
+Decline of at least 1 point; same edition,B2.limit_1.same_decline.n,20,0,20,0,TRUE
+Decline of at least 1 point; both,B2.limit_1.both_decline.n,18,0,18,0,TRUE
+40% class changed by revision,B3.revision_cross40.n,12,0,12,0,TRUE
+40% class changed by revision; down,B3.revision_cross40.down.n,10,0,10,0,TRUE
+40% class changed by revision; up,B3.revision_cross40.up.n,2,0,2,0,TRUE
+40% class changed over time,B3.time_cross40.n,2,0,2,0,TRUE
+Intervals of 2019 not overlapping,B3.ui_not_overlapping_2019.n,0,0,0,0,TRUE
+New value outside old interval,B3.new_value_outside_old_ui.n,8,0,8,0,TRUE
+Previous transition; countries,C1.countries,183,0,183,0,TRUE
+Previous transition; mixed,C1.mean_1,5.39,0.005,5.38579234972678,-0.00420765027322378,TRUE
+Previous transition; same edition,C1.mean_0,0.75,0.005,0.753551912568306,0.003551912568306,TRUE
+Previous transition; opposite direction,C1.opposite.n,87,0,87,0,TRUE
+Previous transition; mixed decline,C1.mixed_decline.n,116,0,116,0,TRUE
+Previous transition; decline lost,C1.mixed_decline_not_in_same.n,40,0,40,0,TRUE
+Previous transition; mixed increase,C1.mixed_increase.n,66,0,66,0,TRUE
+Previous transition; increase lost,C1.mixed_increase_not_in_same.n,51,0,51,0,TRUE
+H3 mean difference,S8.H3.beta,-0.0607,0.00005,-0.060699481865285,0.000000518134715014884,TRUE
+World; pregnant; 2021 edition 2019,DATA.world.pregnant.2021ed.2019,36.5,0.00001,36.5,0,TRUE
+World; pregnant; 2025 edition 2019,DATA.world.pregnant.2025ed.2019,34.6,0.00001,34.6,0,TRUE
+World; pregnant; 2025 edition 2023,DATA.world.pregnant.2025ed.2023,35.5,0.00001,35.5,0,TRUE
+World; all women; 2021 edition 2012,D1.world.2012.2021ed,28.5,0.00001,28.5,0,TRUE
+World; all women; 2025 edition 2012,D1.world.2012.2025ed,27.6,0.00001,27.6,0,TRUE
+World; all women; 2025 edition 2023,D1.world.2023.2025ed,30.7,0.00001,30.7,0,TRUE
+Non-pregnant decline 2012-2023; mixed,D1.nonpregnant.mixed_decline.n,72,0,72,0,TRUE
+Non-pregnant decline 2012-2023; same edition,D1.nonpregnant.same_decline.n,36,0,36,0,TRUE
+Iron use; countries,F1.countries,46,0,46,0,TRUE
+Iron use 90 days; richest higher,F1.gap90.positive.n,43,0,43,0,TRUE
+Iron use 90 days; median gap,F1.gap90.median,16.25,0.00001,16.25,0,TRUE
+Iron use 180 days; richest higher,F1.gap180.positive.n,43,0,43,0,TRUE
+Iron use 180 days; median gap,F1.gap180.median,9.3,0.00001,9.3,0,TRUE
+Countries with smaller mixed mean,A0.countries_mixed_smaller.n,13,0,13,0,TRUE
+Pairs with guaranteed increase,A0.arithmetic.guaranteed.n,2148,0,2148,0,TRUE
+Lost increases 2000,B2.year.2000.increase_not_in_same.n,82,0,82,0,TRUE
+Lost declines 2000,B2.year.2000.decline_not_in_same.n,4,0,4,0,TRUE
+Lost increases 2015,B2.year.2015.increase_not_in_same.n,24,0,24,0,TRUE
+Lost declines 2015,B2.year.2015.decline_not_in_same.n,28,0,28,0,TRUE
+Lost increases 2019,B2.year.2019.increase_not_in_same.n,8,0,8,0,TRUE
+Lost declines 2019,B2.year.2019.decline_not_in_same.n,48,0,48,0,TRUE
+Probability jump countries,B3.probability_0_8_to_0_2.n,2,0,2,0,TRUE
+S1 lowest,S1.H1.rounding.low,158,0,158,0,TRUE
+S1 highest,S1.H1.rounding.high,168,0,168,0,TRUE
+S2 larger,A0.positive.n,2982,0,2982,0,TRUE
+S2 smaller,A0.negative.n,791,0,791,0,TRUE
+S2 equal,A0.zero.n,87,0,87,0,TRUE
+S3 lowest beta,S3.beta.min,1.66,0.0005,1.66006060606061,0.0000606060606063164,TRUE
+S3 highest beta,S3.beta.max,2.841,0.0005,2.84128571428571,0.000285714285714001,TRUE
+S4 lowest beta,S4.beta.min,2.147,0.0005,2.14725388601036,0.000253886010363136,TRUE
+S4 highest beta,S4.beta.max,2.415,0.0005,2.41512953367876,0.000129533678755678,TRUE
+S5 H1 birth weighted,B1.H1.share_birth_weighted,82.36,0.005,82.3627127991684,0.00271279916842104,TRUE
+S6 one year,S6.H1.years_1.n,187,0,187,0,TRUE
+S6 four years,S6.H1.years_4.n,166,0,166,0,TRUE
+S6 eight years,S6.H1.years_8.n,140,0,140,0,TRUE
+S6 twelve years,S6.H1.years_12.n,109,0,109,0,TRUE
+S7,S7.revision_of_change_larger.n,95,0,95,0,TRUE
+S9,S9.H1.larger.n,163,0,163,0,TRUE
+S10 lowest,S10.H1.pairing.min,107,0,107,0,TRUE
+S10 highest,S10.H1.pairing.max,192,0,192,0,TRUE
+Unknown answers low,F1.gap90.unknown_low.positive.n,40,0,40,0,TRUE
+Unknown answers high,F1.gap90.unknown_high.positive.n,45,0,45,0,TRUE
+All women surveys,F1.all_women.countries,42,0,42,0,TRUE
+All women surveys positive,F1.all_women.gap90.positive.n,39,0,39,0,TRUE
+Class-changed countries with a survey,F1.class_changed.with_survey.n,5,0,5,0,TRUE
+World; pregnant; mixed-edition change 2019-2023,DATA.world.pregnant.mixed_change_2019_2023,-1,0.00001,-1,0,TRUE
+World; pregnant; same-edition change 2019-2023,DATA.world.pregnant.same_change_2019_2023,0.9,0.00001,0.9,0,TRUE
+Archive; India 2012,D1.archive.India.2012,53.2,0.00001,53.2,0,TRUE
+Archive; India 2019,D1.archive.India.2019,53,0.00001,53,0,TRUE
+Archive; Turkiye without values,D1.archive.Turkiye.values.n,0,0,0,0,TRUE
+S9 countries and areas,S9.countries,194,0,194,0,TRUE
+Probability of 40% or more; IDN; 2021 edition,B3.probability.IDN.2021ed,0.82,0.005,0.817635685068905,-0.0023643149310949,TRUE
+Probability of 40% or more; IDN; 2025 edition,B3.probability.IDN.2025ed,0.03,0.005,0.0310266742777294,0.00102667427772945,TRUE
+Probability of 40% or more; LAO; 2021 edition,B3.probability.LAO.2021ed,0.94,0.005,0.939358388216596,-0.000641611783403717,TRUE
+Probability of 40% or more; LAO; 2025 edition,B3.probability.LAO.2025ed,0.14,0.005,0.140830872426465,0.000830872426465318,TRUE
+Probability of 40% or more; YEM; 2021 edition,B3.probability.YEM.2021ed,0.96,0.005,0.960904038999673,0.000904038999672951,TRUE
+Probability of 40% or more; YEM; 2025 edition,B3.probability.YEM.2025ed,0.48,0.005,0.48431032672417,0.00431032672416976,TRUE
+Probability of 40% or more; BGD; 2021 edition,B3.probability.BGD.2021ed,0.61,0.005,0.610498999872565,0.000498999872564521,TRUE
+Probability of 40% or more; BGD; 2025 edition,B3.probability.BGD.2025ed,0.47,0.005,0.466748169129253,-0.00325183087074743,TRUE
+Probability of 40% or more; KEN; 2021 edition,B3.probability.KEN.2021ed,0.51,0.005,0.514711311557092,0.0047113115570917,TRUE
+Probability of 40% or more; KEN; 2025 edition,B3.probability.KEN.2025ed,0.44,0.005,0.441425506027756,0.00142550602775615,TRUE
+Probability of 40% or more; NPL; 2021 edition,B3.probability.NPL.2021ed,0.66,0.005,0.663497694552667,0.00349769455266735,TRUE
+Probability of 40% or more; NPL; 2025 edition,B3.probability.NPL.2025ed,0.13,0.005,0.127733982217136,-0.00226601778286353,TRUE
+Probability of 40% or more; CPV; 2021 edition,B3.probability.CPV.2021ed,0.18,0.005,0.184262966126213,0.00426296612621313,TRUE
+Probability of 40% or more; CPV; 2025 edition,B3.probability.CPV.2025ed,0.72,0.005,0.717414995629787,-0.00258500437021325,TRUE
+Probability of 40% or more; KGZ; 2021 edition,B3.probability.KGZ.2021ed,0.25,0.005,0.251095965534756,0.00109596553475588,TRUE
+Probability of 40% or more; KGZ; 2025 edition,B3.probability.KGZ.2025ed,0.52,0.005,0.520921522211706,0.000921522211706161,TRUE
+Any record; none; countries,E1.any_record.none.n,74,0,74,0,TRUE
+Any record; none; median absolute revision,E1.any_record.none.abs_revision.median,2.05,0.00001,2.05,0,TRUE
+Any record; none; median absolute same-edition change,E1.any_record.none.abs_same_change.median,0.2,0.00001,0.2,0,TRUE
+Any record; none; median revision,E1.any_record.none.signed_revision.median,-0.2,0.00001,-0.2,0,TRUE
+Any record; none; larger revision,E1.any_record.none.revision_larger.n,63,0,63,0,TRUE
+Any record; 2019 or earlier; countries,E1.any_record.to2019.n,88,0,88,0,TRUE
+Any record; 2019 or earlier; median absolute revision,E1.any_record.to2019.abs_revision.median,2.85,0.00001,2.85,0,TRUE
+Any record; 2019 or earlier; median absolute same-edition change,E1.any_record.to2019.abs_same_change.median,0.8,0.00001,0.8,0,TRUE
+Any record; 2019 or earlier; median revision,E1.any_record.to2019.signed_revision.median,-1.6,0.00001,-1.6,0,TRUE
+Any record; 2019 or earlier; larger revision,E1.any_record.to2019.revision_larger.n,74,0,74,0,TRUE
+Any record; 2020 or later; countries,E1.any_record.from2020.n,31,0,31,0,TRUE
+Any record; 2020 or later; median absolute revision,E1.any_record.from2020.abs_revision.median,2.8,0.00001,2.8,0,TRUE
+Any record; 2020 or later; median absolute same-edition change,E1.any_record.from2020.abs_same_change.median,1.1,0.00001,1.1,0,TRUE
+Any record; 2020 or later; median revision,E1.any_record.from2020.signed_revision.median,0.3,0.00001,0.3,0,TRUE
+Any record; 2020 or later; larger revision,E1.any_record.from2020.revision_larger.n,25,0,25,0,TRUE
+HemoCue 301; countries,E1.device.h301.n,22,0,22,0,TRUE
+HemoCue 301; median revision,E1.device.h301.signed_revision.median,-2.1,0.00001,-2.1,0,TRUE
+HemoCue 301; revised down,E1.device.h301.revision_down.n,15,0,15,0,TRUE
+HemoCue 301; revised up,E1.device.h301.revision_up.n,7,0,7,0,TRUE
+Region AFR; median revision,E1.region.AFR.signed_revision.median,-1.5,0.00001,-1.5,0,TRUE
+Region AMR; median revision,E1.region.AMR.signed_revision.median,3.1,0.00001,3.1,0,TRUE
+Region EMR; median revision,E1.region.EMR.signed_revision.median,0.4,0.00001,0.4,0,TRUE
+Region EUR; median revision,E1.region.EUR.signed_revision.median,-0.2,0.00001,-0.2,0,TRUE
+Region SEAR; median revision,E1.region.SEAR.signed_revision.median,-5.95,0.00001,-5.95,0,TRUE
+Region WPR; median revision,E1.region.WPR.signed_revision.median,-8.35,0.00001,-8.35,0,TRUE
+Latest record; IDN,E1.latest_record.IDN,2015,0,2015,0,TRUE
+Latest record; LAO,E1.latest_record.LAO,2006,0,2006,0,TRUE
+Latest record; PNG,E1.latest_record.PNG,2005,0,2005,0,TRUE
+Latest record; NPL,E1.latest_record.NPL,2022,0,2022,0,TRUE
+Latest record; BGD,E1.latest_record.BGD,2011,0,2011,0,TRUE
+Latest record; FJI,E1.latest_record.FJI,2010,0,2010,0,TRUE
+Latest record; KEN,E1.latest_record.KEN,1999,0,1999,0,TRUE
+Latest record; KGZ,E1.latest_record.KGZ,2021,0,2021,0,TRUE
+Class-changed countries without a record,E1.class_changed.without_record.n,4,0,4,0,TRUE
+Class-changed countries with 40% inside both intervals,B3.revision_cross40.both_ui_include_40.n,12,0,12,0,TRUE
+2030 target; countries,D1.countries,189,0,189,0,TRUE
+2030 target; decline; mixed editions,D1.mixed_decline.n,70,0,70,0,TRUE
+2030 target; decline; 2025 edition,D1.same_decline.n,38,0,38,0,TRUE
+2030 target; decline; both,D1.both_decline.n,30,0,30,0,TRUE
+2030 target; decline of 10% or more; mixed editions,D1.mixed_decline_10pct.n,34,0,34,0,TRUE
+2030 target; decline of 10% or more; 2025 edition,D1.same_decline_10pct.n,6,0,6,0,TRUE
+2030 target; decline of 10% or more; both,D1.both_decline_10pct.n,6,0,6,0,TRUE
+2030 target; target level shifts by at least 1 point,D1.target_shift.at_least_1_point.n,108,0,108,0,TRUE
+Previous change; mean difference,C1.beta,4.63,0.005,4.63224043715847,0.00224043715846989,TRUE
+Previous change; mean difference; lowest,C1.beta.rounding.low,4.15,0.005,4.14972677595628,-0.00027322404371688,TRUE
+Previous change; mean difference; highest,C1.beta.rounding.high,5.13,0.005,5.13224043715847,0.00224043715846989,TRUE
+Previous change; larger revision; lowest,C1.revision_larger.n.rounding.low,151,0,151,0,TRUE
+Previous change; larger revision; highest,C1.revision_larger.n.rounding.high,174,0,174,0,TRUE
+Previous change; opposite direction; lowest,C1.opposite.n.rounding.low,81,0,81,0,TRUE
+Previous change; opposite direction; highest,C1.opposite.n.rounding.high,96,0,96,0,TRUE
+Without the largest revisions; mean difference,S11.beta,1.73,0.005,1.72814207650273,-0.0018579234972671,TRUE
+National record for pregnant women; none,E1.record.none.n,92,0,92,0,TRUE
+National record for pregnant women; 2019 or earlier,E1.record.to2019.n,72,0,72,0,TRUE
+National record for pregnant women; 2020 or later,E1.record.from2020.n,29,0,29,0,TRUE
+Mean difference; part from the size of the revisions,A0.arithmetic.size_part,2.2,0.005,2.20243523316062,0.00243523316062166,TRUE
+Mean difference; part from the direction of the revisions,A0.arithmetic.direction_part,0.08,0.005,0.0804922279792746,0.000492227979274604,TRUE
+Primary model; CR2 interval; lower limit,A0.ci_region_cr2.low,0.15,0.005,0.145503215992608,-0.00449678400739248,TRUE
+Primary model; CR2 interval; upper limit,A0.ci_region_cr2.high,4.42,0.005,4.42035170628719,0.000351706287188947,TRUE
+2023 value inside the 2019 interval,B2.value2023_inside_ui2019.n,192,0,192,0,TRUE
+40% or more in 2019; 2021 edition,B3.at_or_above40.2021ed.2019.n,46,0,46,0,TRUE
+40% or more in 2019; 2025 edition,B3.at_or_above40.2025ed.2019.n,38,0,38,0,TRUE
+Share of the common shift in the sum of squares,S7.shift.share_of_squares,93,0.05,93.0037249597564,0.00372495975639708,TRUE
+Published number of data sources for women; 2021 edition,E2.list2021.sources,408,0,408,0,TRUE
+Published number of countries with data for women; 2021 edition,E2.list2021.countries,124,0,124,0,TRUE
+National records for women; no national record; countries,E2.women.none.n,66,0,66,0,TRUE
+National records for women; same records; countries,E2.women.same.n,49,0,49,0,TRUE
+National records for women; records added; countries,E2.women.added.n,31,0,31,0,TRUE
+National records for women; records removed; countries,E2.women.removed.n,36,0,36,0,TRUE
+National records for women; records added and removed; countries,E2.women.both.n,11,0,11,0,TRUE
+National records for women; no national record; countries with a larger revision,E2.women.none.revision_larger.n,56,0,56,0,TRUE
+National records for women; same records; countries with a larger revision,E2.women.same.revision_larger.n,39,0,39,0,TRUE
+National records for women; records added; countries with a larger revision,E2.women.added.revision_larger.n,26,0,26,0,TRUE
+National records for women; records removed; countries with a larger revision,E2.women.removed.revision_larger.n,31,0,31,0,TRUE
+National records for women; records added and removed; countries with a larger revision,E2.women.both.revision_larger.n,10,0,10,0,TRUE
+National records for pregnant women; no national record; countries,E2.pregnant.none.n,82,0,82,0,TRUE
+National records for pregnant women; same records; countries,E2.pregnant.same.n,43,0,43,0,TRUE
+National records for pregnant women; records added; countries,E2.pregnant.added.n,31,0,31,0,TRUE
+National records for pregnant women; records removed; countries,E2.pregnant.removed.n,26,0,26,0,TRUE
+National records for pregnant women; records added and removed; countries,E2.pregnant.both.n,11,0,11,0,TRUE
+National records for pregnant women; no national record; countries with a larger revision,E2.pregnant.none.revision_larger.n,69,0,69,0,TRUE
+National records for pregnant women; same records; countries with a larger revision,E2.pregnant.same.revision_larger.n,34,0,34,0,TRUE
+National records for pregnant women; records added; countries with a larger revision,E2.pregnant.added.revision_larger.n,28,0,28,0,TRUE
+National records for pregnant women; records removed; countries with a larger revision,E2.pregnant.removed.revision_larger.n,23,0,23,0,TRUE
+National records for pregnant women; records added and removed; countries with a larger revision,E2.pregnant.both.revision_larger.n,8,0,8,0,TRUE
+National records for women; no national record; median absolute revision,E2.women.none.abs_revision.median,1.8,0.05,1.8,0,TRUE
+National records for women; same records; median absolute revision,E2.women.same.abs_revision.median,2.2,0.05,2.2,0,TRUE
+National records for women; records added; median absolute revision,E2.women.added.abs_revision.median,2,0.05,2,0,TRUE
+National records for women; records removed; median absolute revision,E2.women.removed.abs_revision.median,4.7,0.05,4.65,-0.0499999999999998,TRUE
+National records for women; records added and removed; median absolute revision,E2.women.both.abs_revision.median,6,0.05,6,0,TRUE
+National records for women; no national record; median signed revision,E2.women.none.signed_revision.median,-0.2,0.05,-0.2,0,TRUE
+National records for women; same records; median signed revision,E2.women.same.signed_revision.median,-1.4,0.05,-1.4,0,TRUE
+National records for women; records added; median signed revision,E2.women.added.signed_revision.median,-0.5,0.05,-0.5,0,TRUE
+National records for women; records removed; median signed revision,E2.women.removed.signed_revision.median,-2.3,0.05,-2.25,0.0499999999999998,TRUE
+National records for women; records added and removed; median signed revision,E2.women.both.signed_revision.median,1.6,0.05,1.6,0,TRUE
+Matched rows of the two input lists; same key,E2.match.key.rows,533,0,533,0,TRUE
+Matched rows; years differ by one,E2.match.one_year.rows,3,0,3,0,TRUE
+Matches by key rejected after reading,E2.match.key_rejected.rows,3,0,3,0,TRUE
+Countries with records read by hand,E2.match.read.countries,33,0,33,0,TRUE
+Matches kept as unclear,E2.match.unclear.rows,1,0,1,0,TRUE
+Matched rows with two means,E2.match.mean_compared.rows,432,0,432,0,TRUE
+Matched rows with equal means,E2.match.mean_equal.rows,421,0,421,0,TRUE
+Same records; individual-level data replaced by summary statistics,E2.women.same.with_individual_to_summary.n,25,0,25,0,TRUE
+Same records; no change from individual-level data to summary statistics,E2.women.same.without_individual_to_summary.n,24,0,24,0,TRUE
+Same records; no change from individual-level data to summary statistics; larger revision,E2.women.same.without_individual_to_summary.revision_larger.n,20,0,20,0,TRUE
+Records removed and none added; South-East Asia or Western Pacific Region,E2.women.removed.south_east_asia_or_western_pacific.n,15,0,15,0,TRUE
+Same records; South-East Asia or Western Pacific Region,E2.women.same.south_east_asia_or_western_pacific.n,7,0,7,0,TRUE
+Anemia in pregnant women; survey of 2018 in Indonesia,E2.removed_survey.IDN.2018.pregnant.prevalence,48.9,0.05,48.9000022411346,0.00000224113464497577,TRUE
+Anemia in pregnant women; survey of 2017 in the Lao People's Democratic Republic,E2.removed_survey.LAO.2017.pregnant.prevalence,47.3,0.05,47.2895101269549,-0.0104898730450742,TRUE
+Removed national rows,E2.removed.national_rows.n,95,0,95,0,TRUE
+Removed national rows without a mean,E2.removed.national_rows.without_mean.n,71,0,71,0,TRUE
+Matched national rows of the 2021 list,E2.matched.national_rows.n,540,0,540,0,TRUE
+Matched national rows of the 2021 list without a mean,E2.matched.national_rows.without_mean.n,81,0,81,0,TRUE
+Matched pairs of rows,E2.match.pairs,580,0,580,0,TRUE
+Matched pairs of rows; individual-level data replaced by summary statistics,E2.match.individual_to_summary.pairs,260,0,260,0,TRUE
+Pesaran CD; formula minus package; mixed editions,P.A.mixed.cd.formula_minus_package,0,0.00000001,-0.0000000000000541788836017076,-0.0000000000000541788836017076,TRUE
+Pesaran CD; formula minus package; same edition,P.A.same.cd.formula_minus_package,0,0.00000001,-0.00000000000147792889038101,-0.00000000000147792889038101,TRUE
+Pesaran CD; formula minus package; within-pair difference,P.A.difference.cd.formula_minus_package,0,0.00000001,0.000000000000227373675443232,0.000000000000227373675443232,TRUE
+Pesaran CD; mixed editions,P.A.mixed.cd,7.291,0.0005,7.29081845440205,-0.000181545597946808,TRUE
+Pesaran CD; same edition,P.A.same.cd,280.812,0.0005,280.812226073465,0.000226073464602905,TRUE
+Pesaran CD; within-pair difference,P.A.difference.cd,92.599,0.0005,92.5986851207972,-0.000314879202775842,TRUE
+Truncated CIPS; specifications that reject a unit root,P.B.rejected.n,0,0,0,0,TRUE
+Truncated CIPS; within-pair difference; intercept; one lag,P.B.difference.intercept.lag1.cips,-0.9726,0.00005,-0.972580563110593,0.0000194368894067543,TRUE
+Wooldridge test; coefficient,P.C.coefficient,0.9953,0.00005,0.995349316549961,0.0000493165499607651,TRUE
+Standard error; country and start-year clusters,P.D.country_year.se,0.2603,0.00005,0.260277014038549,-0.0000229859614513939,TRUE
+Standard error; Driscoll-Kraay; 4 lags,P.D.dk4.se,0.2712,0.00005,0.271199026433158,-0.000000973566841699913,TRUE
+Standard error; Driscoll-Kraay; 6 lags,P.D.dk6.se,0.3005,0.00005,0.300481166221015,-0.00001883377898515,TRUE

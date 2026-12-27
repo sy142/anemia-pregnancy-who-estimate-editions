@@ -1,0 +1,17 @@
+iso3,country,rev2000,rev2010,rev2019,rev_min,rev_max,ayni_isaret_yil,ortalama,sinif_degisti,ilk10
+BGD,Bangladesh,1,-1,-2.7,-2.7,1,14,-0.88,TRUE,FALSE
+CPV,Cabo Verde,4.7,5,9.9,4.3,9.9,20,5.795,TRUE,FALSE
+FJI,Fiji,-8.3,-10.1,-10.2,-10.4,-8.3,20,-9.67,TRUE,FALSE
+IDN,Indonesia,-4.8,-6.9,-15.3,-15.3,-4.7,20,-7.98,TRUE,TRUE
+KEN,Kenya,-1.5,-2.2,-1.5,-2.2,-1.5,20,-1.96,TRUE,FALSE
+KGZ,Kyrgyzstan,-0.3,1.2,3.9,-0.3,3.9,18,1.37,TRUE,FALSE
+KIR,Kiribati,-7.8,-11.4,-12,-12.3,-7.8,20,-10.695,TRUE,TRUE
+LAO,Lao People's Democratic Republic,-5.4,-10.3,-15.2,-15.2,-5.4,20,-10.1,TRUE,TRUE
+MHL,Marshall Islands,-9.8,-11.9,-12.9,-12.9,-9.8,20,-11.615,FALSE,TRUE
+NPL,Nepal,-7.9,-5.5,-6,-7.9,-5.3,20,-6.035,TRUE,FALSE
+NRU,Nauru,-10.1,-12.2,-11.5,-12.3,-10.1,20,-11.615,FALSE,TRUE
+PNG,Papua New Guinea,-10.8,-13.7,-13.4,-14.1,-10.8,20,-13.07,TRUE,TRUE
+SLB,Solomon Islands,-10.8,-14.2,-14.5,-14.8,-10.8,20,-13.465,TRUE,TRUE
+TON,Tonga,-11.2,-13.4,-13.8,-13.8,-11.2,20,-12.98,FALSE,TRUE
+WSM,Samoa,-10.6,-14.3,-14.3,-15.1,-10.6,20,-13.47,FALSE,TRUE
+YEM,Yemen,-17,-19.4,-17.9,-19.6,-17,20,-18.535,TRUE,TRUE

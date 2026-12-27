@@ -1,0 +1,18 @@
+﻿Software,Version,Use
+R,4.6.1,All calculations and tables
+data.table,1.18.6.1,Data handling
+fixest,0.14.2,Fixed effects models with clustered variance
+plm,2.6.7,Tests for panel data
+jsonlite,2.0.0,Reading of data files
+readxl,1.5.0.1,Reading of data files
+digest,0.6.39,Verification of data files
+stringi,1.8.9,Sorting of country names
+officer,0.7.7,Tables in document format
+flextable,0.10.3,Tables in document format
+writexl,2.0.1,Tables in spreadsheet format
+Python,3.13.16,Figures
+numpy,2.5.4,Figures
+pandas,3.0.6,Figures
+matplotlib,3.11.2,Figures
+pillow,12.3.0,Figure files
+colorspacious,1.1.2,Check of figure colors

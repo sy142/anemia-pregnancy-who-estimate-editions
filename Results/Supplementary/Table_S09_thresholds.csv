@@ -1,0 +1,23 @@
+﻿Measure,40% threshold,20% threshold
+Countries at or above the threshold in 2019,"",""
+2021 edition,46,151
+2025 edition,38,161
+Countries that change class,"",""
+By the revision for 2019,12,12
+"By the revision, from at or above to below the threshold",10,1
+"By the revision, from below to at or above the threshold",2,11
+"Over time, from 2019 to 2023 within the 2025 edition",2,1
+"Over time, from at or above to below the threshold",1,0
+"Over time, from below to at or above the threshold",1,1
+By revision only,11,12
+Over time only,1,1
+By both,1,0
+By neither,180,180
+"Revision compared with time, P value (Holm-adjusted P value in parentheses)","",""
+"Exact McNemar test, two-sided",0.006 (0.013),not tested
+64 sign patterns of the six WHO regions,0.188 (0.375),not tested
+Uncertainty of the estimates for 2019,"",""
+Uncertainty intervals of the two editions do not overlap,0,0
+Value of the 2025 edition outside the interval of the 2021 edition,8,8
+"Approximate probability of 40% or more moves from at least 0.8 to at most 0.2, or the reverse",2,–
+"Class changed by revision, and the intervals of both editions include the threshold",12,12

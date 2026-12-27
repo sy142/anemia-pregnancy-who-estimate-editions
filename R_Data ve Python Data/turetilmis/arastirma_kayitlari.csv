@@ -1,0 +1,194 @@
+iso3,country,region,R,T,son,h301,son_kadin,kan,yalniz_alt,kayit_grubu,kadin_grubu,kan_grubu
+AFG,Afghanistan,EMR,-45,-4,2013,FALSE,2013,capillary+venous,FALSE,to2019,to2019,mixed
+AGO,Angola,AFR,-28,4,2007,FALSE,2007,capillary,FALSE,to2019,to2019,capillary
+ALB,Albania,EUR,2,8,2018,FALSE,2018,capillary,FALSE,to2019,to2019,capillary
+AND,Andorra,EUR,-4,-1,,FALSE,,,,none,none,
+ARE,United Arab Emirates,EMR,50,-1,,FALSE,,,,none,none,
+ARG,Argentina,AMR,47,-9,2005,FALSE,2005,venous,FALSE,to2019,to2019,venous
+ARM,Armenia,EUR,37,5,2016,TRUE,2016,capillary,FALSE,to2019,to2019,capillary
+ATG,Antigua and Barbuda,AMR,52,6,,FALSE,,,,none,none,
+AUS,Australia,WPR,-14,-4,,FALSE,2012,venous,FALSE,none,to2019,venous
+AUT,Austria,EUR,-12,1,,FALSE,,,,none,none,
+AZE,Azerbaijan,EUR,-14,5,2013,FALSE,2013,capillary+venous,FALSE,to2019,to2019,mixed
+BDI,Burundi,AFR,-25,30,2017,FALSE,2017,capillary,FALSE,to2019,to2019,capillary
+BEL,Belgium,EUR,-26,3,2011,FALSE,2011,venous,FALSE,to2019,to2019,venous
+BEN,Benin,AFR,20,1,2018,FALSE,2018,capillary,FALSE,to2019,to2019,capillary
+BFA,Burkina Faso,AFR,-55,-3,2021,TRUE,2021,capillary+venous,FALSE,from2020,from2020,mixed
+BGD,Bangladesh,SEAR,-27,-9,2011,TRUE,2011,capillary+venous,FALSE,to2019,to2019,mixed
+BGR,Bulgaria,EUR,-4,2,,FALSE,,,,none,none,
+BHR,Bahrain,EMR,-38,4,,FALSE,2002,venous,FALSE,none,to2019,venous
+BHS,Bahamas,AMR,68,5,,FALSE,,,,none,none,
+BIH,Bosnia and Herzegovina,EUR,-12,0,,FALSE,,,,none,none,
+BLR,Belarus,EUR,3,2,2023,FALSE,2023,venous,FALSE,from2020,from2020,venous
+BLZ,Belize,AMR,48,8,,FALSE,,,,none,none,
+BOL,Bolivia (Plurinational State of),AMR,-72,-10,2016,FALSE,2016,capillary,FALSE,to2019,to2019,capillary
+BRA,Brazil,AMR,30,10,2007,FALSE,2014,capillary+venous,FALSE,to2019,to2019,mixed
+BRB,Barbados,AMR,53,6,,FALSE,,,,none,none,
+BRN,Brunei Darussalam,WPR,-14,-2,1995,FALSE,2011,venous,FALSE,to2019,to2019,venous
+BTN,Bhutan,SEAR,-50,-6,2015,TRUE,2015,capillary,FALSE,to2019,to2019,capillary
+BWA,Botswana,AFR,-7,7,,FALSE,,,,none,none,
+CAF,Central African Republic,AFR,-35,4,1999,FALSE,1999,capillary,FALSE,to2019,to2019,capillary
+CAN,Canada,AMR,-8,-1,2019,FALSE,2019,venous,FALSE,to2019,to2019,venous
+CHE,Switzerland,EUR,2,0,1999,FALSE,1999,venous,FALSE,to2019,to2019,venous
+CHL,Chile,AMR,21,-1,,FALSE,2003,venous,FALSE,none,to2019,venous
+CHN,China,WPR,-32,-11,2016,FALSE,2019,capillary+venous,FALSE,to2019,to2019,mixed
+CIV,Côte d'Ivoire,AFR,16,13,2021,FALSE,2021,capillary+venous,FALSE,from2020,from2020,mixed
+CMR,Cameroon,AFR,-35,1,2018,FALSE,2018,capillary+venous,FALSE,to2019,to2019,mixed
+COD,Democratic Republic of the Congo,AFR,-22,8,2014,FALSE,2014,capillary,FALSE,to2019,to2019,capillary
+COG,Congo,AFR,-33,-9,2012,FALSE,2012,capillary,FALSE,to2019,to2019,capillary
+COK,Cook Islands,WPR,-79,-1,,FALSE,,,,none,none,
+COL,Colombia,AMR,43,9,2016,FALSE,2016,venous,FALSE,to2019,to2019,venous
+COM,Comoros,AFR,-30,5,,FALSE,,,,none,none,
+CPV,Cabo Verde,AFR,99,1,,FALSE,,,,none,none,
+CRI,Costa Rica,AMR,47,10,,FALSE,2009,venous,FALSE,none,to2019,venous
+CUB,Cuba,AMR,38,8,,FALSE,2018,venous,TRUE,none,to2019,venous
+CYP,Cyprus,EUR,-16,1,,FALSE,,,,none,none,
+CZE,Czechia,EUR,20,1,,FALSE,,,,none,none,
+DEU,Germany,EUR,-12,1,,FALSE,2006,venous,FALSE,none,to2019,venous
+DJI,Djibouti,EMR,-6,8,,FALSE,,,,none,none,
+DMA,Dominica,AMR,32,6,1996,FALSE,1996,venous,FALSE,to2019,to2019,venous
+DNK,Denmark,EUR,1,1,,FALSE,,,,none,none,
+DOM,Dominican Republic,AMR,-9,6,,FALSE,,,,none,none,
+DZA,Algeria,AFR,7,14,,FALSE,,,,none,none,
+ECU,Ecuador,AMR,65,7,2024,FALSE,2024,capillary+venous,FALSE,from2020,from2020,mixed
+EGY,Egypt,EMR,69,34,2022,FALSE,2022,capillary+unspecified,FALSE,from2020,from2020,mixed
+ERI,Eritrea,AFR,-4,11,,FALSE,,,,none,none,
+ESP,Spain,EUR,-28,-1,,FALSE,,,,none,none,
+EST,Estonia,EUR,14,1,,FALSE,,,,none,none,
+ETH,Ethiopia,AFR,-39,11,2016,FALSE,2019,capillary+venous,FALSE,to2019,to2019,mixed
+FIN,Finland,EUR,-10,-2,,FALSE,2000,venous,FALSE,none,to2019,venous
+FJI,Fiji,WPR,-102,-5,2004,FALSE,2010,capillary+venous,FALSE,to2019,to2019,mixed
+FRA,France,EUR,-18,4,,FALSE,2007,venous,FALSE,none,to2019,venous
+FSM,Micronesia (Federated States of),WPR,-95,1,,FALSE,2000,venous,TRUE,none,to2019,venous
+GAB,Gabon,AFR,19,4,2021,FALSE,2021,capillary,FALSE,from2020,from2020,capillary
+GBR,United Kingdom of Great Britain and Northern Ireland,EUR,-17,-5,,FALSE,2019,venous,FALSE,none,to2019,venous
+GEO,Georgia,EUR,30,9,2005,FALSE,2005,capillary,FALSE,to2019,to2019,capillary
+GHA,Ghana,AFR,-15,-4,2023,TRUE,2023,capillary+venous,FALSE,from2020,from2020,mixed
+GIN,Guinea,AFR,-19,-9,2018,FALSE,2018,capillary,FALSE,to2019,to2019,capillary
+GMB,Gambia,AFR,14,-24,2020,TRUE,2020,capillary,FALSE,from2020,from2020,capillary
+GNB,Guinea-Bissau,AFR,-14,2,,FALSE,,,,none,none,
+GNQ,Equatorial Guinea,AFR,-53,1,,FALSE,,,,none,none,
+GRC,Greece,EUR,-36,-1,,FALSE,,,,none,none,
+GRD,Grenada,AMR,30,6,,FALSE,,,,none,none,
+GTM,Guatemala,AMR,64,17,2019,TRUE,2019,capillary+venous,FALSE,to2019,to2019,mixed
+GUY,Guyana,AMR,-7,-4,2012,FALSE,2012,capillary+venous,FALSE,to2019,to2019,mixed
+HND,Honduras,AMR,18,13,2012,FALSE,2012,capillary+venous,FALSE,to2019,to2019,mixed
+HRV,Croatia,EUR,13,1,,FALSE,,,,none,none,
+HTI,Haiti,AMR,-30,-2,2017,FALSE,2017,capillary,FALSE,to2019,to2019,capillary
+HUN,Hungary,EUR,21,2,,FALSE,,,,none,none,
+IDN,Indonesia,WPR,-153,-18,,FALSE,2015,capillary,TRUE,none,to2019,capillary
+IND,India,SEAR,-29,-6,2021,FALSE,2021,capillary,FALSE,from2020,from2020,capillary
+IRL,Ireland,EUR,-18,-5,,FALSE,,,,none,none,
+IRN,Iran (Islamic Republic of),EMR,17,24,2015,FALSE,2015,venous,FALSE,to2019,to2019,venous
+IRQ,Iraq,EMR,4,16,2007,FALSE,2012,capillary+venous,FALSE,to2019,to2019,mixed
+ISL,Iceland,EUR,0,-2,,FALSE,,,,none,none,
+ISR,Israel,EUR,-25,-2,,FALSE,,,,none,none,
+ITA,Italy,EUR,-22,1,,FALSE,,,,none,none,
+JAM,Jamaica,AMR,29,9,,FALSE,,,,none,none,
+JOR,Jordan,EMR,-13,9,2023,FALSE,2023,capillary+venous,FALSE,from2020,from2020,mixed
+JPN,Japan,WPR,12,-21,,FALSE,2019,venous,FALSE,none,to2019,venous
+KAZ,Kazakhstan,EUR,1,8,1999,FALSE,1999,capillary,FALSE,to2019,to2019,capillary
+KEN,Kenya,AFR,-15,10,1999,FALSE,1999,capillary,FALSE,to2019,to2019,capillary
+KGZ,Kyrgyzstan,EUR,39,23,2021,TRUE,2021,capillary+venous,FALSE,from2020,from2020,mixed
+KHM,Cambodia,WPR,-84,-21,2014,FALSE,2014,capillary,FALSE,to2019,to2019,capillary
+KIR,Kiribati,WPR,-120,-3,,FALSE,,,,none,none,
+KNA,Saint Kitts and Nevis,AMR,59,8,,FALSE,,,,none,none,
+KOR,Republic of Korea,WPR,28,-16,2022,FALSE,2022,capillary+venous,FALSE,from2020,from2020,mixed
+KWT,Kuwait,EMR,44,4,,FALSE,,,,none,none,
+LAO,Lao People's Democratic Republic,WPR,-152,-18,,FALSE,2006,capillary,FALSE,none,to2019,capillary
+LBN,Lebanon,EMR,41,18,2023,FALSE,2023,venous,FALSE,from2020,from2020,venous
+LBR,Liberia,AFR,-23,18,2020,FALSE,2020,capillary+venous,FALSE,from2020,from2020,mixed
+LBY,Libya,EMR,17,10,,FALSE,,,,none,none,
+LCA,Saint Lucia,AMR,56,7,,FALSE,,,,none,none,
+LKA,Sri Lanka,SEAR,-93,-24,2022,FALSE,2022,capillary+venous,FALSE,from2020,from2020,mixed
+LSO,Lesotho,AFR,-4,27,2024,FALSE,2024,capillary,FALSE,from2020,from2020,capillary
+LTU,Lithuania,EUR,27,1,,FALSE,,,,none,none,
+LUX,Luxembourg,EUR,7,-2,,FALSE,,,,none,none,
+LVA,Latvia,EUR,-10,-3,2023,FALSE,2023,venous,FALSE,from2020,from2020,venous
+MAR,Morocco,EMR,-4,15,2000,FALSE,2000,venous,FALSE,to2019,to2019,venous
+MCO,Monaco,EUR,-7,-2,,FALSE,,,,none,none,
+MDA,Republic of Moldova,EUR,-5,3,2005,FALSE,2005,capillary,FALSE,to2019,to2019,capillary
+MDG,Madagascar,AFR,-12,12,2009,FALSE,2009,capillary,FALSE,to2019,to2019,capillary
+MDV,Maldives,SEAR,-59,-21,2017,FALSE,2017,capillary,FALSE,to2019,to2019,capillary
+MEX,Mexico,AMR,42,13,2023,FALSE,2023,capillary+unspecified+venous,FALSE,from2020,from2020,mixed
+MHL,Marshall Islands,WPR,-129,-10,,FALSE,,,,none,none,
+MKD,North Macedonia,EUR,-14,1,,FALSE,1999,capillary,FALSE,none,to2019,capillary
+MLI,Mali,AFR,18,13,2018,FALSE,2018,capillary,FALSE,to2019,to2019,capillary
+MLT,Malta,EUR,-24,1,,FALSE,,,,none,none,
+MMR,Myanmar,SEAR,-53,9,2016,FALSE,2016,capillary,FALSE,to2019,to2019,capillary
+MNE,Montenegro,EUR,80,9,2022,FALSE,2022,venous,FALSE,from2020,from2020,venous
+MNG,Mongolia,WPR,30,0,2016,FALSE,2016,venous,FALSE,to2019,to2019,venous
+MOZ,Mozambique,AFR,70,18,2023,FALSE,2023,capillary,FALSE,from2020,from2020,capillary
+MRT,Mauritania,AFR,41,7,2021,FALSE,2021,capillary,FALSE,from2020,from2020,capillary
+MUS,Mauritius,AFR,36,11,1995,FALSE,2022,venous,FALSE,to2019,from2020,venous
+MWI,Malawi,AFR,-20,13,2016,TRUE,2016,capillary+venous,FALSE,to2019,to2019,mixed
+MYS,Malaysia,WPR,-8,-14,2019,FALSE,2019,capillary,FALSE,to2019,to2019,capillary
+NAM,Namibia,AFR,-20,13,2013,FALSE,2013,capillary,FALSE,to2019,to2019,capillary
+NER,Niger,AFR,3,7,2012,FALSE,2012,capillary,FALSE,to2019,to2019,capillary
+NGA,Nigeria,AFR,-94,-15,2021,TRUE,2021,capillary+venous,FALSE,from2020,from2020,mixed
+NIU,Niue,WPR,-83,-1,,FALSE,,,,none,none,
+NLD,Netherlands (Kingdom of the),EUR,-5,-2,,FALSE,,,,none,none,
+NOR,Norway,EUR,-2,-2,,FALSE,,,,none,none,
+NPL,Nepal,SEAR,-60,-13,2022,TRUE,2022,capillary+venous,FALSE,from2020,from2020,mixed
+NRU,Nauru,WPR,-115,-1,,FALSE,,,,none,none,
+NZL,New Zealand,WPR,-29,1,,FALSE,2015,venous,FALSE,none,to2019,venous
+OMN,Oman,EMR,50,4,2008,TRUE,2017,capillary+venous,FALSE,to2019,to2019,mixed
+PAK,Pakistan,EMR,-22,-27,2019,TRUE,2019,venous,FALSE,to2019,to2019,venous
+PAN,Panama,AMR,40,9,2019,FALSE,2019,venous,FALSE,to2019,to2019,venous
+PER,Peru,AMR,5,12,2023,TRUE,2023,capillary+unspecified+venous,FALSE,from2020,from2020,mixed
+PHL,Philippines,WPR,20,-35,2024,FALSE,2024,capillary+venous,FALSE,from2020,from2020,mixed
+PLW,Palau,WPR,-85,1,,FALSE,,,,none,none,
+PNG,Papua New Guinea,WPR,-134,2,,FALSE,2005,capillary,FALSE,none,to2019,capillary
+POL,Poland,EUR,27,3,,FALSE,,,,none,none,
+PRK,Democratic People's Republic of Korea,SEAR,-77,-14,1998,FALSE,1998,capillary,FALSE,to2019,to2019,capillary
+PRT,Portugal,EUR,-30,-1,,FALSE,,,,none,none,
+PRY,Paraguay,AMR,15,9,,FALSE,,,,none,none,
+QAT,Qatar,EMR,-13,-5,2023,FALSE,2023,venous,FALSE,from2020,from2020,venous
+ROU,Romania,EUR,-2,1,,FALSE,,,,none,none,
+RUS,Russian Federation,EUR,12,2,,FALSE,,,,none,none,
+RWA,Rwanda,AFR,-6,10,2020,FALSE,2020,capillary,FALSE,from2020,from2020,capillary
+SAU,Saudi Arabia,EMR,-66,1,2019,FALSE,2019,venous,FALSE,to2019,to2019,venous
+SDN,Sudan,EMR,-4,16,,FALSE,,,,none,none,
+SEN,Senegal,AFR,-33,-19,2018,TRUE,2018,capillary+venous,FALSE,to2019,to2019,mixed
+SGP,Singapore,WPR,-5,-1,,FALSE,,,,none,none,
+SLB,Solomon Islands,WPR,-145,0,,FALSE,,,,none,none,
+SLE,Sierra Leone,AFR,-21,14,2019,FALSE,2019,capillary+venous,FALSE,to2019,to2019,mixed
+SLV,El Salvador,AMR,64,7,2003,FALSE,2003,capillary,FALSE,to2019,to2019,capillary
+SMR,San Marino,EUR,-8,-1,,FALSE,,,,none,none,
+SOM,Somalia,EMR,34,7,2019,TRUE,2019,capillary,FALSE,to2019,to2019,capillary
+SRB,Serbia,EUR,-1,1,,FALSE,,,,none,none,
+SSD,South Sudan,AFR,7,15,,FALSE,,,,none,none,
+STP,Sao Tome and Principe,AFR,-83,4,2009,FALSE,2009,capillary,FALSE,to2019,to2019,capillary
+SUR,Suriname,AMR,21,6,,FALSE,,,,none,none,
+SVK,Slovakia,EUR,7,2,,FALSE,,,,none,none,
+SVN,Slovenia,EUR,21,3,,FALSE,,,,none,none,
+SWE,Sweden,EUR,-12,0,,FALSE,,,,none,none,
+SWZ,Eswatini,AFR,-32,11,2007,FALSE,2007,capillary,FALSE,to2019,to2019,capillary
+SYC,Seychelles,AFR,-7,4,,FALSE,,,,none,none,
+SYR,Syrian Arab Republic,EMR,6,14,,FALSE,,,,none,none,
+TCD,Chad,AFR,61,-2,,FALSE,,,,none,none,
+TGO,Togo,AFR,-9,-2,2014,FALSE,2014,capillary+unspecified,FALSE,to2019,to2019,mixed
+THA,Thailand,SEAR,-63,-21,2003,FALSE,2014,capillary+venous,FALSE,to2019,to2019,mixed
+TJK,Tajikistan,EUR,-4,14,2017,FALSE,2017,capillary,FALSE,to2019,to2019,capillary
+TKM,Turkmenistan,EUR,71,11,2000,FALSE,2000,capillary,FALSE,to2019,to2019,capillary
+TLS,Timor-Leste,SEAR,-69,-4,2016,FALSE,2016,capillary,FALSE,to2019,to2019,capillary
+TON,Tonga,WPR,-138,-1,,FALSE,,,,none,none,
+TTO,Trinidad and Tobago,AMR,60,9,,FALSE,,,,none,none,
+TUN,Tunisia,EMR,16,10,,FALSE,1997,venous,FALSE,none,to2019,venous
+TUR,Türkiye,EUR,18,6,,FALSE,,,,none,none,
+TUV,Tuvalu,WPR,-87,4,2015,TRUE,2015,capillary,FALSE,to2019,to2019,capillary
+TZA,United Republic of Tanzania,AFR,-5,-10,2022,FALSE,2022,capillary+venous,FALSE,from2020,from2020,mixed
+UGA,Uganda,AFR,-45,6,2016,TRUE,2019,capillary+venous,FALSE,to2019,to2019,mixed
+UKR,Ukraine,EUR,4,5,,FALSE,2002,capillary,FALSE,none,to2019,capillary
+URY,Uruguay,AMR,-5,-3,,FALSE,,,,none,none,
+USA,United States of America,AMR,-14,1,2023,FALSE,2023,venous,FALSE,from2020,from2020,venous
+UZB,Uzbekistan,EUR,-2,10,1996,TRUE,2017,capillary+venous,FALSE,to2019,to2019,mixed
+VCT,Saint Vincent and the Grenadines,AMR,28,5,,FALSE,,,,none,none,
+VEN,Venezuela (Bolivarian Republic of),AMR,18,9,,FALSE,,,,none,none,
+VNM,Viet Nam,WPR,-23,-8,2001,TRUE,2010,capillary+venous,FALSE,to2019,to2019,mixed
+VUT,Vanuatu,WPR,42,4,,FALSE,,,,none,none,
+WSM,Samoa,WPR,-143,0,1999,FALSE,1999,capillary,FALSE,to2019,to2019,capillary
+YEM,Yemen,EMR,-179,16,,FALSE,,,,none,none,
+ZAF,South Africa,AFR,-20,5,2016,FALSE,2016,capillary+venous,FALSE,to2019,to2019,mixed
+ZMB,Zambia,AFR,-30,4,2018,TRUE,2023,capillary+venous,FALSE,to2019,from2020,mixed
+ZWE,Zimbabwe,AFR,-20,4,2015,TRUE,2015,capillary+venous,FALSE,to2019,to2019,mixed

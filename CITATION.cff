@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite them as below."
+type: software
+title: "Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material"
+version: "1.0.0"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25690923"
+license: MIT
+authors:
+  - family-names: "Sayan"
+    given-names: "Sena"
+    affiliation: "Prof. Dr. Cemil Taşcıoğlu City Hospital"
+    orcid: "https://orcid.org/0000-0001-6758-1127"
+  - family-names: "Yılmaz"
+    given-names: "Salim"
+    affiliation: "Acibadem Mehmet Ali Aydinlar University"
+    orcid: "https://orcid.org/0000-0003-2405-5084"
+  - family-names: "Günal"
+    given-names: "Ahmet Murat"
+    affiliation: "Haliç University"
+    orcid: "https://orcid.org/0000-0001-9109-1080"
+abstract: >-
+  R and Python code, result tables, figures, and supplementary material of a comparison of two
+  editions of the World Health Organization (WHO) estimates of anemia in pregnancy, published in
+  2021 and 2025. For 193 countries, the analysis compares the four-year change in prevalence when
+  the baseline comes from the 2021 edition and the endpoint from the 2025 edition with the change
+  when both values come from the 2025 edition. Further analyses cover the direction of the change,
+  the 40% threshold, the previous change of edition, the 2030 target for women aged 15–49 years, the
+  survey records behind the two editions, and the use of iron-containing supplements by wealth in 46
+  countries. The source files are public and are not included. The repository lists their addresses,
+  dates of access, and SHA-256 values, and it holds the derived country tables and the analysis
+  plan. It contains no data on individuals.
+keywords:
+  - "anemia"
+  - "pregnancy"
+  - "prevalence"
+  - "health estimates"
+  - "World Health Organization"
+  - "global nutrition targets"
+  - "iron supplementation"
+  - "panel data"
+  - "reproducible analysis"

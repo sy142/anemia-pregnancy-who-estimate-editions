@@ -1,0 +1,80 @@
+iso3,country,input_list,beginyear,endyear,adminlevel,pregnancy,samplesize,mean,below110,individual_level,device,blood,row,match
+BGD,Bangladesh,2021 edition,2001,2001,National,non-pregnant,275,,,0,"","",41,none
+BGD,Bangladesh,2021 edition,2001,2001,National,pregnant,108,,0.469999998807907,0,"","",42,none
+BGD,Bangladesh,2021 edition,2011,2011,National,non-pregnant,1031,124,,0,"","",45,key
+BGD,Bangladesh,2021 edition,2011,2011,National,non-pregnant,5333,121.498838090882,0.166844462438656,1,"","",46,key
+BGD,Bangladesh,2021 edition,2011,2011,National,pregnant,354,110.004742128224,0.497585561761067,1,"","",47,key
+BGD,Bangladesh,2025 edition,2011,2011,National,Non-pregnant women (NPW),5333,121.498838090882,,0,HemoCue B or 201+,Capillary puncture,27,key
+BGD,Bangladesh,2025 edition,2011,2011,National,"Non-pregnant, non-lactating women (NPNLW)",1031,124,,0,HemoCue 301,Venipuncture,28,key
+BGD,Bangladesh,2025 edition,2011,2011,National,Pregnant women,354,110.004742128223,,0,HemoCue B or 201+,Capillary puncture,26,key
+CPV,Cabo Verde,2021 edition,2005,2005,National,non-pregnant,2136,,,0,"","",112,none
+CPV,Cabo Verde,2021 edition,2005,2005,National,pregnant,146,,0.432000011205673,0,"","",113,none
+CPV,Cabo Verde,2021 edition,2018,2018,National,non-pregnant,2592,,,0,"","",116,none
+CPV,Cabo Verde,2021 edition,2018,2018,National,pregnant,116,,0.224999994039536,0,"","",117,none
+FJI,Fiji,2021 edition,2004,2004,National,non-pregnant,749,122,0.218999996781349,0,"","",250,key
+FJI,Fiji,2021 edition,2004,2004,National,pregnant,62,111,0.435000002384186,0,"","",251,key
+FJI,Fiji,2025 edition,2004,2004,National,Non-pregnant women (NPW),749,122,,0,HemoCue B or 201+,Capillary puncture,167,key
+FJI,Fiji,2025 edition,2004,2004,National,Pregnant women,62,111,,0,HemoCue B or 201+,Capillary puncture,168,key
+FJI,Fiji,2021 edition,2010,2010,National,non-pregnant,869,124.2,,0,"","",252,key
+FJI,Fiji,2025 edition,2010,2010,National,Non-pregnant women (NPW),869,124.2,,0,Laboratory,Venipuncture,169,key
+IDN,Indonesia,2021 edition,1997,1997,Subnational,all women,7807,123.481847808118,0.167698219418526,1,"","",377,key
+IDN,Indonesia,2025 edition,1997,1997,Subnational,Women,7807,123.481847808117,,0,HemoCue B or 201+,Capillary puncture,251,key
+IDN,Indonesia,2021 edition,2000,2000,Subnational,all women,10227,122.347581229135,0.170180544257164,1,"","",379,key
+IDN,Indonesia,2025 edition,2000,2000,Subnational,Women,10227,122.347581229134,,0,HemoCue B or 201+,Capillary puncture,252,key
+IDN,Indonesia,2021 edition,2008,2008,Subnational,all women,11548,126.278252106796,0.0936547368764877,1,"","",381,none
+IDN,Indonesia,2021 edition,2013,2013,National,non-pregnant,8058,,,0,"","",384,none
+IDN,Indonesia,2021 edition,2013,2013,National,pregnant,294,,0.370999991893768,0,"","",385,none
+IDN,Indonesia,2021 edition,2014,2015,Subnational,all women,13817,124.471058047549,0.139379233121872,1,"","",387,key
+IDN,Indonesia,2025 edition,2014,2015,Subnational,Women,13817,124.471058047549,,0,HemoCue B or 201+,Capillary puncture,253,key
+IDN,Indonesia,2021 edition,2018,2018,National,pregnant,538,,0.489000022411346,0,"","",389,none
+KEN,Kenya,2021 edition,1999,1999,National,non-pregnant,2735,122,0.185000002384186,0,"","",443,key
+KEN,Kenya,2021 edition,1999,1999,National,pregnant,390,108,0.550999999046326,0,"","",444,key
+KEN,Kenya,2025 edition,1999,1999,National,Non-pregnant women (NPW),2735,122,,0,HemoCue B or 201+,Capillary puncture,300,key
+KEN,Kenya,2025 edition,1999,1999,National,Pregnant women,390,108,,0,HemoCue B or 201+,Capillary puncture,299,key
+KEN,Kenya,2021 edition,2011,2011,National,non-pregnant,592,,,0,"","",447,none
+KEN,Kenya,2021 edition,2011,2011,National,pregnant,104,,0.415999978780746,0,"","",448,none
+KIR,Kiribati,no record in either list,,,,,,,,,,,,
+KGZ,Kyrgyzstan,2021 edition,1997,1997,National,non-pregnant,3547,121.661639434722,0.19029909021425,1,"","",451,key
+KGZ,Kyrgyzstan,2021 edition,1997,1997,National,pregnant,213,112.944051068945,0.383140959900263,1,"","",452,key
+KGZ,Kyrgyzstan,2025 edition,1997,1997,National,Non-pregnant women (NPW),3547,121.661639434721,,0,HemoCue B or 201+,Capillary puncture,302,key
+KGZ,Kyrgyzstan,2025 edition,1997,1997,National,Pregnant women,213,112.944051068944,,0,HemoCue B or 201+,Capillary puncture,301,key
+KGZ,Kyrgyzstan,2021 edition,2009,2009,National,non-pregnant,1026,,,0,"","",454,none
+KGZ,Kyrgyzstan,2021 edition,2012,2012,National,non-pregnant,7493,122.618156744147,0.178709255273769,1,"","",456,key
+KGZ,Kyrgyzstan,2021 edition,2012,2012,National,pregnant,579,112.947448818709,0.378322101828531,1,"","",457,key
+KGZ,Kyrgyzstan,2025 edition,2012,2012,National,Non-pregnant women (NPW),7493,122.618156744146,,0,HemoCue B or 201+,Capillary puncture,304,key
+KGZ,Kyrgyzstan,2025 edition,2012,2012,National,Pregnant women,579,112.947448818709,,0,HemoCue B or 201+,Capillary puncture,303,key
+KGZ,Kyrgyzstan,2025 edition,2021,2021,National,Non-pregnant women (NPW),1155,126.114205521305,0.120550524101814,1,HemoCue 301,Venipuncture,305,none
+KGZ,Kyrgyzstan,2025 edition,2021,2021,National,Pregnant women,142,109.933966850617,0.466389528359561,1,HemoCue 301,Venipuncture,306,none
+LAO,Lao People's Democratic Republic,2021 edition,2006,2006,National,non-pregnant,825,123,0.184000000357628,0,"","",460,key
+LAO,Lao People's Democratic Republic,2025 edition,2006,2006,National,Non-pregnant women (NPW),825,123,,0,HemoCue B or 201+,Capillary puncture,307,key
+LAO,Lao People's Democratic Republic,2021 edition,2017,2017,National,non-pregnant,11965,122.075456520802,0.166307764080879,1,"","",462,none
+LAO,Lao People's Democratic Republic,2021 edition,2017,2017,National,pregnant,593,109.46256303831,0.472895101269549,1,"","",463,none
+NPL,Nepal,2021 edition,1997,1998,National,non-pregnant,3437,,,0,"","",607,none
+NPL,Nepal,2021 edition,1997,1998,National,pregnant,418,,0.745999991893768,0,"","",608,none
+NPL,Nepal,2021 edition,2006,2006,National,non-pregnant,10066,124.218065950365,0.163504354561378,1,"","",610,key
+NPL,Nepal,2021 edition,2006,2006,National,pregnant,618,112.10065432492,0.41351245852161,1,"","",611,key
+NPL,Nepal,2025 edition,2006,2006,National,Non-pregnant women (NPW),10066,124.218065950365,,0,HemoCue B or 201+,Capillary puncture,393,key
+NPL,Nepal,2025 edition,2006,2006,National,Pregnant women,618,112.100654324919,,0,HemoCue B or 201+,Capillary puncture,394,key
+NPL,Nepal,2021 edition,2011,2011,National,non-pregnant,5808,124.700409443794,0.15066802529337,1,"","",613,key
+NPL,Nepal,2021 edition,2011,2011,National,pregnant,295,111.530800008745,0.472033427813381,1,"","",614,key
+NPL,Nepal,2025 edition,2011,2011,National,Non-pregnant women (NPW),5808,124.700409443794,,0,HemoCue B or 201+,Capillary puncture,395,key
+NPL,Nepal,2025 edition,2011,2011,National,Pregnant women,295,111.530800008744,,0,HemoCue B or 201+,Capillary puncture,396,key
+NPL,Nepal,2021 edition,2014,2014,National,non-pregnant,1881,,,0,"","",615,none
+NPL,Nepal,2021 edition,2016,2016,National,non-pregnant,2136,128.379094323674,0.072200608358272,1,"","",618,key
+NPL,Nepal,2021 edition,2016,2016,National,non-pregnant,6148,121.750918723484,0.183916812688179,1,"","",619,key
+NPL,Nepal,2021 edition,2016,2016,National,pregnant,204,115.559086643814,0.271651412641172,1,"","",620,key
+NPL,Nepal,2021 edition,2016,2016,National,pregnant,289,111.037773115589,0.460785468997733,1,"","",621,key
+NPL,Nepal,2025 edition,2016,2016,National,Non-pregnant women (NPW),2136,128.379094323673,0.072200608,1,HemoCue 301,Venipuncture,397,key
+NPL,Nepal,2025 edition,2016,2016,National,Non-pregnant women (NPW),6148,121.750918723484,,0,HemoCue B or 201+,Capillary puncture,398,key
+NPL,Nepal,2025 edition,2016,2016,National,Pregnant women,204,115.559086643813,0.271651412641172,1,HemoCue 301,Venipuncture,399,key
+NPL,Nepal,2025 edition,2016,2016,National,Pregnant women,289,111.037773115589,,0,HemoCue B or 201+,Capillary puncture,400,key
+NPL,Nepal,2025 edition,2022,2022,National,Non-pregnant women (NPW),7013,124.7,,0,HemoCue B or 201+,Capillary puncture,402,none
+NPL,Nepal,2025 edition,2022,2022,National,Pregnant women,304,114.6,,0,HemoCue B or 201+,Capillary puncture,401,none
+PNG,Papua New Guinea,2021 edition,2005,2005,National,non-pregnant,760,126,,0,"","",677,key
+PNG,Papua New Guinea,2025 edition,2005,2005,National,Non-pregnant women (NPW),760,126,,0,HemoCue B or 201+,Capillary puncture,436,key
+SLB,Solomon Islands,2021 edition,2006,2007,National,non-pregnant,2292,,,0,"","",857,none
+SLB,Solomon Islands,2021 edition,2006,2007,National,pregnant,217,,0.601000010967255,0,"","",858,none
+SLB,Solomon Islands,2021 edition,2015,2015,National,non-pregnant,4130,,,0,"","",860,none
+SLB,Solomon Islands,2021 edition,2015,2015,National,pregnant,384,,0.541000008583069,0,"","",861,none
+YEM,Yemen,2021 edition,2013,2013,National,non-pregnant,6802,108.613667984125,0.492384275180213,1,"","",1038,none
+YEM,Yemen,2021 edition,2013,2013,National,pregnant,609,95.5817610884172,0.783377869449939,1,"","",1039,none

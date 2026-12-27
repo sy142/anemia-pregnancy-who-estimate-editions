@@ -1,0 +1,26 @@
+﻿Series,Terms and lags,N,T,Statistic,5% critical value,P value
+"A. Dependence between countries, Pesaran CD test. Null hypothesis: no dependence between countries","","","","","",""
+Absolute mixed-edition change,"",193,20,7.3,"",<0.001
+Absolute same-edition change,"",193,20,280.8,"",<0.001
+Within-pair difference,"",193,20,92.6,"",<0.001
+"B. Unit root, truncated CIPS test. Null hypothesis: a unit root in all countries","","","","","",""
+Absolute mixed-edition change,"Intercept, no lag",193,19,−0.09,−2.04,>0.10
+"","Intercept, 1 lag",193,18,−0.93,−2.04,>0.10
+"","Intercept, 2 lags",193,17,−1.04,−2.04,>0.10
+"","Intercept and trend, no lag",193,19,−1.27,−2.56,>0.10
+"","Intercept and trend, 1 lag",193,18,−1.63,−2.56,>0.10
+"","Intercept and trend, 2 lags",193,17,−1.60,−2.56,>0.10
+Absolute same-edition change,"Intercept, no lag",193,19,−1.41,−2.04,>0.10
+"","Intercept, 1 lag",193,18,−1.50,−2.04,>0.10
+"","Intercept, 2 lags",193,17,−1.14,−2.04,>0.10
+"","Intercept and trend, no lag",193,19,−1.81,−2.56,>0.10
+"","Intercept and trend, 1 lag",193,18,−2.10,−2.56,>0.10
+"","Intercept and trend, 2 lags",193,17,−1.76,−2.56,>0.10
+Within-pair difference,"Intercept, no lag",193,19,−0.75,−2.04,>0.10
+"","Intercept, 1 lag",193,18,−0.97,−2.04,>0.10
+"","Intercept, 2 lags",193,17,−0.94,−2.04,>0.10
+"","Intercept and trend, no lag",193,19,−1.20,−2.56,>0.10
+"","Intercept and trend, 1 lag",193,18,−1.40,−2.56,>0.10
+"","Intercept and trend, 2 lags",193,17,−1.11,−2.56,>0.10
+"C. Correlation between start years, Wooldridge test. Null hypothesis: no serial correlation within countries","","","","","",""
+Within-pair difference,Previous start year,193,19,142.9,"",<0.001
