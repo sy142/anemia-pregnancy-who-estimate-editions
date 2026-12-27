@@ -5,40 +5,61 @@ st <- function(kod, ad) doldur(yazim(E[[kod]]$satir[[ad]]))
 ga <- function(v, d = 2) ar(v[1], v[2], d)
 op <- function(p) ifelse(p < 0.005, "<0.01", ifelse(p >= 0.995, ">0.99", sy(p, 2)))
 
-t1_seri <- function(k) yazim(E$T1$seri[[k]])
-t1 <- rbind(grup_satiri(st("T1", "a"), 7),
-            t(sapply(seq_len(nrow(PA)), function(i) with(PA[i], c(t1_seri(series), "", sy(N), sy(T), sy(cd, 1), "", pv(p))))),
-            grup_satiri(st("T1", "b"), 7),
-            t(sapply(seq_len(nrow(PB)), function(i) with(PB[i], c(if (terms == "intercept" && lags == 0) t1_seri(series) else "", paste(E$T1$terim[[terms]], E$T1$gecikme[[as.character(lags)]], sep = ", "),
+ort_ceyrek <- function(a, b, c) paste0(sy(b, 1), " (", ar(a, c, 1), ")")
+grup_ozeti <- function(ad, z) c(ad, sy(z$n), sy(z$asagi), sy(z$yukari), ort_ceyrek(z$r1, z$r2, z$r3), ort_ceyrek(z$t1, z$t2, z$t3), sy(z$buyuk))
+t1 <- t(sapply(BOLGELER, function(k) {
+  z <- E1[bolme == "region" & grup == k]
+  y <- B2_bolge[region == k]
+  stopifnot(nrow(z) == 1, z$n == y$countries, z$asagi == y$rev_down, z$yukari == y$rev_up)
+  c(grup_ozeti(yazim(ETIKET$bolge[[k]]), z), sy(y$mixed_down), sy(y$same_down))
+}))
+tum <- B2_bolge[region == "ALL"]
+t1 <- rbind(t1, c(yazim(ETIKET$bolge$ALL), sy(tum$countries), sy(tum$rev_down), sy(tum$rev_up), with(B1[measure == "abs_revision"], ort_ceyrek(q1, q2, q3)),
+                  with(B1[measure == "within2025"], ort_ceyrek(q1, q2, q3)), sy(SAYILAR$B1.H1.larger.n$value), sy(tum$mixed_down), sy(tum$same_down)))
+stopifnot(all(sapply(c(2:4, 7:9), function(j) sum(as.integer(t1[1:6, j])) == as.integer(t1[7, j]))))
+tablo_yaz("T1", t1, c(4.4, 1.7, 1.5, 1.3, 2.4, 2.4, 1.7, 1.5, 1.5), TAB, toplam = 7)
+
+t2_seri <- function(k) yazim(E$T2$seri[[k]])
+t2 <- rbind(grup_satiri(st("T2", "a"), 7),
+            t(sapply(seq_len(nrow(PA)), function(i) with(PA[i], c(t2_seri(series), "", sy(N), sy(T), sy(cd, 1), "", pv(p))))),
+            grup_satiri(st("T2", "b"), 7),
+            t(sapply(seq_len(nrow(PB)), function(i) with(PB[i], c(t2_seri(series), paste(E$T2$terim[[terms]], E$T2$gecikme[[as.character(lags)]], sep = ", "),
                                                                  sy(N), sy(T), sy(cips, 2), sy(cv5, 2), p)))),
-            grup_satiri(st("T1", "c"), 7),
-            c(t1_seri("difference"), st("T1", "onceki"), sy(PC$N), sy(PC$T), sy(PC$t, 1), "", pv(PC$p)))
-tablo_yaz("T1", t1, c(4.67, 3.79, 1.13, 1.13, 1.77, 1.94, 1.57), TAB, punto = 8, grup = which(t1[, 3] == ""), bosluk = 1.2, girinti = TRUE)
+            grup_satiri(st("T2", "c"), 7),
+            c(t2_seri("difference"), st("T2", "onceki"), sy(PC$N), sy(PC$T), sy(PC$t, 1), "", pv(PC$p)))
+stopifnot(nrow(PA) == 3, nrow(PB) == 18, identical(PB$series, rep(names(E$T2$seri), each = 6)))
+tablo_yaz("T2", t2, c(4.67, 3.79, 1.13, 1.13, 1.77, 1.94, 1.57), TAB, punto = 8, sola = 1:2, grup = which(t2[, 3] == ""), bosluk = 1.2, girinti = TRUE,
+          dikey = lapply(c(6, 12, 18), function(i) list(i:(i + 5), 1)))
 
-t2_satir <- function(ad, m, sh, aralik, p, ort = TRUE) c(st("T2", ad), if (ort) c(sy(m$m1, 2), sy(m$m0, 2)) else c("", ""), sy(m$b, 2), sy(sh, 2), sy(m$b / sh, 2), ga(aralik), pv(p))
-t2_blok <- function(ad, m) rbind(grup_satiri(st("T2", ad), 8), t2_satir("country", m, m$se_ulke, m$ga_ulke, m$p_ulke), t2_satir("region", m, m$se_bolge, m$ga_bolge, m$p_bolge, FALSE))
-t2 <- rbind(t2_blok("a0", A0),
-            t(sapply(c("country_year", "dk4", "dk6"), function(k) with(PD[variance == k], t2_satir(k, A0, se, c(lo, hi), p, FALSE)))),
-            t2_blok("a1m", A1_mix), t2_blok("a1o", A1_old))
-tablo_yaz("T2", t2, c(4.41, 1.85, 1.98, 1.59, 1.23, 1.32, 2.2, 1.42), TAB, grup = which(t2[, 4] == ""), girinti = TRUE)
+t3_satir <- function(ad, m, kume, sh, aralik, p) c(st("T3", ad), sy(m$m1, 2), sy(m$m0, 2), st("T3", kume), sy(m$b, 2), sy(m$std, 3), sy(sh, 2), sy(m$b / sh, 2), ga(aralik), pv(p))
+t3_iki <- function(ad, m) rbind(t3_satir(ad, m, "country", m$se_ulke, m$ga_ulke, m$p_ulke), t3_satir(ad, m, "region", m$se_bolge, m$ga_bolge, m$p_bolge))
+stopifnot(sy(A1_mix$m0, 2) == sy(A1_old$m0, 2), A1_mix$n == A1_old$n)
+t3 <- rbind(grup_satiri(st("T3", "esas"), 10), t3_iki("mixed", A0),
+            t(sapply(c("country_year", "dk4", "dk6"), function(k) with(PD[variance == k], t3_satir("mixed", A0, k, se, c(lo, hi), p)))),
+            grup_satiri(st("T3", "ortak"), 10), t3_iki("mixed", A1_mix), t3_iki("within2021", A1_old))
+tablo_yaz("T3", t3, c(2.3, 1.7, 1.5, 2.8, 1.1, 1.2, 1.1, 1.1, 2.2, 1.3), TAB, punto = 8, sola = c(1, 4), grup = c(1, 7), girinti = TRUE,
+          dikey = list(list(2:6, c(1:3, 5:6)), list(8:9, c(1:2, 5:6)), list(10:11, c(1:2, 5:6)), list(8:11, 3)))
 
-t3_satir <- function(z) {
-  k <- f1[iso3 == z$iso3]
+t4_satir <- function(z) {
   kayit <- SAYILAR[[paste0("E1.latest_record.", z$iso3)]]$rounded
   if (kayit == "None") kayit <- yazim(ETIKET$ortak$none)
-  dhs <- if (nrow(k) == 1) c(sy(k$u90, 1), sy(k$q90_1, 1), sy(k$q90_5, 1), k$yil) else c(yazim(ETIKET$ortak$no_survey), "", "", "")
+  s <- cikan_gebe[iso3 == z$iso3]
+  cikan <- if (nrow(s) == 0) rep("\u2013", 2) else with(s[.N], c(if (y1 == y2) as.character(y1) else ar(y1, y2), paste0(sy(100 * below110, 1), " (", sy(n), ")")))
   c(ulke_adi(z$country), nk(z$O / 10, z$o_lo / 10, z$o_hi / 10, 1), nk(z$N / 10, z$n_lo / 10, z$n_hi / 10, 1), nk(z$L / 10, z$l_lo / 10, z$l_hi / 10, 1),
-    sy(z$p21, 2), sy(z$p25, 2), kayit, dhs)
+    sy(z$p21, 2), sy(z$p25, 2), kayit, cikan)
 }
 s12 <- c19[SINIF12$iso3][order(N > O, -O)]
 asagi <- which(s12$N < s12$O)
 yukari <- which(s12$N > s12$O)
-t3 <- rbind(grup_satiri(st("T3", "down"), 11), t(sapply(asagi, function(i) t3_satir(s12[i]))),
-            grup_satiri(st("T3", "up"), 11), t(sapply(yukari, function(i) t3_satir(s12[i]))))
-bos <- which(t3[, 8] == yazim(ETIKET$ortak$no_survey))
-stopifnot(length(bos) == 7)
-tablo_yaz("T3", t3, c(3.9, 2.9, 2.9, 2.9, 1.7, 1.7, 2.4, 1.7, 1.7, 1.7, 1.7), TAB, yatay = TRUE, grup = c(1, length(asagi) + 2),
-          birlestir = lapply(bos, function(i) list(i, 8:11)))
+t4 <- rbind(grup_satiri(st("T4", "down"), 9), t(sapply(asagi, function(i) t4_satir(s12[i]))),
+            grup_satiri(st("T4", "up"), 9), t(sapply(yukari, function(i) t4_satir(s12[i]))))
+stopifnot(sum(!t4[, 8] %in% c("", "\u2013")) + 1 == SAYILAR$E2.class_changed.any_removed.n$value, SAYILAR$E2.class_changed.KGZ$value == "both")
+tablo_yaz("T4", t4, c(4.4, 3.1, 3.1, 3.1, 1.9, 1.9, 2.4, 2.1, 3), TAB, yatay = TRUE, grup = c(1, length(asagi) + 2), girinti = TRUE)
+
+t5_blok <- function(z, k, gruplar) rbind(grup_satiri(st("T5", k), 7), t(sapply(gruplar, function(g) grup_ozeti(st("T5", paste0(k, ".", g)), z[bolme == k & grup == g]))))
+t5 <- rbind(t5_blok(E1, "any_record", c("none", "to2019", "from2020")), t5_blok(E2, "women", E2_GRUP))
+for (i in list(2:4, 6:10)) stopifnot(sum(as.integer(t5[i, 2])) == 193, sum(as.integer(t5[i, 7])) == SAYILAR$B1.H1.larger.n$value)
+tablo_yaz("T5", t5, c(5.2, 1.7, 1.6, 1.4, 2.8, 2.8, 1.9), TAB, grup = c(1, 5), girinti = TRUE)
 
 g <- E$S1$govde
 s1 <- do.call(rbind, lapply(g, function(z) if (length(z) == 1) grup_satiri(st("S1", z[[1]]), 5) else doldur(yazim(unlist(z)))))

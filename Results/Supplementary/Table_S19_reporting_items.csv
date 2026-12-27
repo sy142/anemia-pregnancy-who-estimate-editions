@@ -6,9 +6,9 @@ GATHER,"",""
 4,Inclusion and exclusion,Countries with values in both editions. Table S1 gives the number of countries in each analysis and the reason why countries are absent from it
 6,Quality of the input data,"The surveys behind the WHO estimates were not analyzed. Their records in the 2025 input list are described by year, device, and blood sample (Table S14). Table S15 compares them with the records in the 2021 input list"
 8,Access to the data,"The list of source files stored with the analysis code (ham_veri_sha256.csv) gives the address, date of access, and SHA-256 value of each file"
-"9, 10",Overview and steps of the analysis,"Values were read once from the source files and compared in tenths of a percentage point. No value was imputed. Two calculation rules were applied to the same country, start year, and endpoint in a model with a fixed effect for each pair (Table 2)"
+"9, 10",Overview and steps of the analysis,"Values were read once from the source files and compared in tenths of a percentage point. No value was imputed. Two calculation rules were applied to the same country, start year, and endpoint in a model with a fixed effect for each pair (Table 3)"
 "11, 12",Selection and performance of the estimation model,Not applicable: described in the WHO method documents. The sensitivity analyses of the comparison are in Table S17
-"13, 16",Uncertainty,"The 95% uncertainty intervals are those published by WHO for each edition and year (Table S10). No interval was derived for differences between editions or years. The uncertainty of the comparison is described by intervals clustered by country and by region, country bootstrap, and sign patterns of the six regions (Tables 2 and S3)"
+"13, 16",Uncertainty,"The 95% uncertainty intervals are those published by WHO for each edition and year (Table S10). No interval was derived for differences between editions or years. The uncertainty of the comparison is described by intervals clustered by country and by region, country bootstrap, and sign patterns of the six regions (Tables 3 and S3)"
 15,Results by country in a file,"All countries are listed (Tables S10, S13, and S16), and all tables are stored as text and spreadsheet files with the analysis code"
 17,Interpretation and reasons for changes,"The comparison does not show which edition is closer to the prevalence in the population, and it does not show the reasons for a revision. WHO gives its reasons in the method document of the 2025 edition"
 18,Limitations,Discussed in the main text
@@ -17,9 +17,9 @@ STROBE,"",""
 "5, 6, 13",Setting and participants,Countries are the units. No individual data were used. Table S1 gives the number of countries in each analysis
 "7, 8, 11",Variables and data sources,Definitions of all measures and their sources (Tables S1 and S2)
 9,Comparability of the two calculations,"Both calculations use the same countries, start years, and endpoint values and differ only in the edition of the baseline"
-10,Study size,All 193 countries with both editions. Smallest detectable differences are given for country and region clusters (Table 2)
-12,Statistical methods,"Primary model, secondary comparisons with Holm adjustment, exploratory counts, and sensitivity analyses (Tables 2, S5–S9, and S17)"
+10,Study size,All 193 countries with both editions. Smallest detectable differences are given for country and region clusters (Table 3)
+12,Statistical methods,"Primary model, secondary comparisons with Holm adjustment, exploratory counts, and sensitivity analyses (Tables 3, S5–S9, and S17)"
 "12, 14",Missing data,"Countries absent from the 2015 report or from the World Bank archive are named, and the numbers of countries without a survey record or without a survey on supplement use are given (Table S1)"
-16,Main results,"Unweighted country means with intervals, and birth-weighted values next to them (Tables 2, S5, and S17)"
+16,Main results,"Unweighted country means with intervals, and birth-weighted values next to them (Tables 3, S5, and S17)"
 17,Other analyses,"Previous change of edition, 2030 target, survey records, and use of iron-containing supplements (Tables S11–S16)"
 "19, 22",Limitations and funding,Stated in the main text

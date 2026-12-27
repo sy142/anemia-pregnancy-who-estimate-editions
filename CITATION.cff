@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this code or these outputs, please cite them as below."
 type: software
 title: "Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-27"
-doi: "10.5281/zenodo.25690923"
+doi: "10.5281/zenodo.25694700"
 license: MIT
 authors:
   - family-names: "Sayan"

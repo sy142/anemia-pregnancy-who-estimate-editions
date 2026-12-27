@@ -92,11 +92,11 @@ The other columns have the same meaning as in `iki_baski.csv`.
 | `kapi_tablosu.csv` | 244 expected values, results, and differences |
 | `girdi_kayit_eslesmesi.csv` | Every survey record of the two lists and how it was matched |
 | `girdi_ulke_gruplari.csv` | Group of each country in Table S15 |
-| `girdi_sinif_degisen_12_ulke.csv` | Records of the 12 countries in Table 3 |
+| `girdi_sinif_degisen_12_ulke.csv` | Records of the 12 countries in Table 4 |
 | `girdi_bir_yil_farkli.csv` | Records matched although their years differ by one |
 | `bosluk_butun_kadinlar.csv` | Four values for all women read from the second file of the 2025 edition |
 | `arsiv_seri_aykiri.csv`, `arsiv_seri_eksik.csv` | Archived series for all women: values outside the range of the two groups (none) and countries without a value |
 | `onceki_gecis_yon_2011_dogumlari.csv` | Direction of the change from 2011 to 2015 in the two calculations, with live births |
 | `rapor2015_yirmi_satir.csv` | Twenty rows of Table A3.3 drawn for a check against the report |
-| `uc_ulkeler_desen.csv`, `uc_ulkeler_seri.csv`, `uc_ulkeler_seri.png` | Both series of the ten countries with the largest revisions and of the countries in Table 3 |
+| `uc_ulkeler_desen.csv`, `uc_ulkeler_seri.csv`, `uc_ulkeler_seri.png` | Both series of the ten countries with the largest revisions and of the countries in Table 4 |
 | `palet_uzakliklari.csv` | Distances between the figure colors under color vision deficiency and in grayscale |

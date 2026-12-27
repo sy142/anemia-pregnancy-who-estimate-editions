@@ -1,6 +1,6 @@
 # Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material
 
-Version 1.0.0 (2026-12-27)
+Version 1.1.0 (2026-12-27)
 
 Authors:
 
@@ -39,13 +39,13 @@ Codes/
   girdi_eslesme_kararlari.csv     survey records matched after reading, with the reason
   ulke_kodlari.csv, ulke_adlari_2015.csv   country codes and names
   araclar/                        blank template for the tables, script that built the country codes
-  denetim/                        simulations for the tests in Table 1, check of the figure colors
+  denetim/                        simulations for the tests in Table 2, check of the figure colors
   fonts/                          typefaces with their licenses
 R_Data ve Python Data/
   turetilmis/                     derived country tables
   figur_verileri/                 data behind each figure panel
 Results/
-  Tables/                         Tables 1–3 (.csv)
+  Tables/                         Tables 1–5 (.csv)
   Supplementary/                  Tables S1–S19 (.csv)
   tablolar_tumu.xlsx              all tables with titles and notes, one sheet each
   sayilar.json                    every reported number: value, rounded value, unit, note
@@ -59,9 +59,11 @@ Folder and file names are partly in Turkish because the scripts read them by nam
 
 | Table | Content |
 |---|---|
-| Table 1 | Panel tests of the absolute four-year changes |
-| Table 2 | Primary model: mean absolute four-year change with values from two editions or from one edition |
-| Table 3 | Twelve countries on different sides of the 40% threshold in the two editions |
+| Table 1 | Revision of the 2019 value and change from 2019 to 2023, by WHO region |
+| Table 2 | Panel tests of the absolute four-year changes |
+| Table 3 | Primary model: mean absolute four-year change with values from two editions or from one edition |
+| Table 4 | Twelve countries on different sides of the 40% threshold in the two editions |
+| Table 5 | Revision and change by survey records in the input lists of the two editions |
 | Table S1 | Data sources and number of countries in each analysis |
 | Table S2 | Definitions of the measures |
 | Table S3 | Mean absolute change by start year and by edition |
@@ -122,4 +124,4 @@ The code, tables, and figures are released under the MIT License (`LICENSE`), an
 
 ## How to cite
 
-Sayan S, Yılmaz S, Günal AM. Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material. Version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25690923
+Sayan S, Yılmaz S, Günal AM. Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material. Version 1.1.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25694700

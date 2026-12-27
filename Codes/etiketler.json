@@ -23,7 +23,14 @@
   },
   "tablolar": {
     "T1": {
-      "no": "Table 1", "dosya": "Table_1_panel_diagnostics",
+      "no": "Table 1", "dosya": "Table_1_regions",
+      "baslik": "Revision of the 2019 prevalence of anemia in pregnancy between the 2021 and 2025 editions of the WHO estimates and change from 2019 to 2023, by WHO region",
+      "sutun": ["WHO region", "Countries", "Lowered", "Raised", "Median absolute (quartiles)", "Median absolute (quartiles)", "Revision larger than change", "Mixed editions", "2025 edition only"],
+      "ust": [["", 2], ["Revision of the 2019 value", 3], ["Change from 2019 to 2023", 1], ["", 1], ["Decline from 2019 to 2023", 2]],
+      "not": "Values are numbers of countries, except for the medians, which are in percentage points. Revision: 2019 value of the 2025 edition minus the 2019 value of the 2021 edition. One country in the European Region has the same value in both editions. Change from 2019 to 2023: both values from the 2025 edition, except under mixed editions, where the 2019 value comes from the 2021 edition. The WHO regions are those in the data file of the 2021 edition, in which Indonesia belongs to the Western Pacific Region."
+    },
+    "T2": {
+      "no": "Table 2", "dosya": "Table_2_panel_diagnostics",
       "baslik": "Panel tests of the absolute four-year changes in the prevalence of anemia in pregnancy in 193 countries, start years 2000–2019",
       "sutun": ["Series", "Terms and lags", "N", "T", "Statistic", "5% critical value", "P value"],
       "seri": {"mixed": "Absolute mixed-edition change", "same": "Absolute same-edition change", "difference": "Within-pair difference"},
@@ -35,32 +42,44 @@
         "c": "C. Correlation between start years, Wooldridge test. Null hypothesis: no serial correlation within countries",
         "onceki": "Previous start year"
       },
-      "not": "CD, cross-section dependence; CIPS, cross-sectionally augmented Im–Pesaran–Shin. N is the number of countries, and T is the number of start years per country that enter the test. The changes are in percentage points. The within-pair difference is the absolute mixed-edition change minus the absolute same-edition change of the same country and start year, and its mean is β of the primary model. The mean correlations between countries are {P.A.mixed.mean_correlation}, {P.A.same.mean_correlation}, and {P.A.difference.mean_correlation} in the three series. The CD test assumes no serial correlation, so its P values are probably too small. A unit root is rejected when the statistic is below the critical value, which was interpolated from published tables. The coefficient of the Wooldridge test is {P.C.coefficient}, and it would be {P.C.null_value} without correlation. The series are short, and the WHO values are smoothed by a model and rounded to one decimal, so the tests describe the published values and not the yearly course of anemia in the population."
-    },
-    "T2": {
-      "no": "Table 2", "dosya": "Table_2_primary_model",
-      "baslik": "Mean absolute four-year change in the prevalence of anemia in pregnancy in 193 countries, with values from two editions or from one edition of the WHO estimates",
-      "sutun": ["Calculation and variance", "This calculation", "2025 edition only", "β", "SE", "t", "95% CI", "P value"],
-      "ust": [["", 1], ["Mean absolute change", 2], ["Difference from the 2025 edition only", 5]],
-      "satir": {
-        "a0": "Primary model: mixed editions, start years 2000–2019, {A0.pairs} pairs",
-        "a1m": "Mixed editions, start years 2000–2015, {A1.mixed_vs_2025.pairs} pairs",
-        "a1o": "2021 edition only, start years 2000–2015, {A1.within2021_vs_2025.pairs} pairs",
-        "country": "Country clusters",
-        "region": "Region clusters",
-        "country_year": "Country and start-year clusters",
-        "dk4": "Driscoll–Kraay, 4 lags",
-        "dk6": "Driscoll–Kraay, 6 lags"
-      },
-      "not": "CI, confidence interval; SE, standard error. Changes and differences are in percentage points. A pair is one country and one start year. Mixed editions: the baseline comes from the 2021 edition and the value four years later from the 2025 edition. 2021 edition only and 2025 edition only: both values come from that edition. β is the mean within-pair difference between the calculation in the block and the 2025 edition only. Because absolute changes are compared, a revision in either direction tends to enlarge the change, so the size of β is more informative than its P value. The intervals describe the composition of countries or regions and do not include the uncertainty of the WHO estimates. The last three intervals of the primary model allow for dependence between all countries, but with 20 start years they are probably too narrow. In the primary model, the ratio of the two means is {A0.ratio} (95% interval {A0.ratio.ci_country_bootstrap} from {DATA.resamples.n} bootstrap samples of countries), the standardized difference is {A0.beta_std} (β divided by the square root of the mean squared within-pair difference), and the P value from the 64 sign patterns of the six WHO regions is {A0.p_region_sign_patterns}. With 80% power, the design detects a difference of {A0.mde_country} points with country clusters and {A0.mde_region} points with region clusters. Differences were calculated from unrounded values."
+      "not": "CD, cross-section dependence; CIPS, cross-sectionally augmented Im–Pesaran–Shin. N is the number of countries, and T is the number of start years per country that enter the test. The within-pair difference is the absolute mixed-edition change minus the absolute same-edition change of the same country and start year. The mean correlations between countries are {P.A.mixed.mean_correlation}, {P.A.same.mean_correlation}, and {P.A.difference.mean_correlation} in the three series. A unit root is rejected when the statistic is below the critical value. The WHO values are smoothed by a model, so the tests describe the published values and not the yearly course of anemia in the population."
     },
     "T3": {
-      "no": "Table 3", "dosya": "Table_3_class_40",
+      "no": "Table 3", "dosya": "Table_3_primary_model",
+      "baslik": "Mean absolute four-year change in the prevalence of anemia in pregnancy in 193 countries, with values from two editions or from one edition of the WHO estimates",
+      "sutun": ["Calculation", "This calculation", "2025 edition only", "Clusters or variance", "B", "Std. B", "SE", "t", "95% CI", "P value"],
+      "ust": [["", 1], ["Mean absolute change", 2], ["", 1], ["Difference from the 2025 edition only", 6]],
+      "satir": {
+        "esas": "Primary model: start years 2000–2019, {A0.pairs} pairs of country and start year",
+        "ortak": "Years covered by both editions: start years 2000–2015, {A1.mixed_vs_2025.pairs} pairs",
+        "mixed": "Mixed editions", "within2021": "2021 edition only",
+        "country": "Country", "region": "Region", "country_year": "Country and start year", "dk4": "Driscoll–Kraay, 4 lags", "dk6": "Driscoll–Kraay, 6 lags"
+      },
+      "not": "B, estimate of the mean within-pair difference from the 2025 edition only, in percentage points; CI, confidence interval; SE, standard error; Std. B, B divided by the square root of the mean squared within-pair difference. Mixed editions: the baseline comes from the 2021 edition and the value four years later from the 2025 edition. There are 193 country clusters and six region clusters, and the intervals do not include the uncertainty of the WHO estimates. In the primary model, the P value from the 64 sign patterns of the six WHO regions is {A0.p_region_sign_patterns}. With 80% power, the design detects a difference of {A0.mde_country} points with country clusters and {A0.mde_region} points with region clusters. Differences were calculated from unrounded values."
+    },
+    "T4": {
+      "no": "Table 4", "dosya": "Table_4_class_40",
       "baslik": "Twelve countries whose 2019 prevalence of anemia in pregnancy is on different sides of the 40% threshold in the 2021 and 2025 editions of the WHO estimates",
-      "sutun": ["Country", "2019, 2021 edition", "2019, 2025 edition", "2023, 2025 edition", "2021 edition", "2025 edition", "Latest hemoglobin record in the 2025 input list", "National", "Poorest quintile", "Richest quintile", "Survey"],
-      "ust": [["", 1], ["Prevalence of anemia in pregnancy, % (95% uncertainty interval)", 3], ["Approximate probability of 40% or more in 2019", 2], ["", 1], ["Use of iron-containing supplements for at least 90 days, %", 4]],
-      "satir": {"down": "40% or more in the 2021 edition, below 40% in the 2025 edition", "up": "Below 40% in the 2021 edition, 40% or more in the 2025 edition"},
-      "not": "In all {B3.revision_cross40.both_ui_include_40.n} countries the uncertainty intervals of both editions include 40%. The two 2019 values describe the same year, so a different class reflects the revision and not a change over time. Within the 2025 edition, Pakistan and Yemen changed class from 2019 to 2023 (Tables S9 and S10). WHO classifies a prevalence of anemia of any severity of 40% or more in pregnant women as a severe public health problem. At or above this threshold WHO prefers a daily dose of 60 mg of elemental iron within the recommended range of 30–60 mg, and a prevalence below 40% does not exclude 60 mg. The probabilities are approximate, refer to one edition at a time, and were derived from the published value and interval. The latest hemoglobin record is the year in which data collection ended in the most recent survey of women listed for the 2025 edition. This column is exploratory. The surveys listed for Indonesia cover only part of the country. None: no survey of women is listed. Supplement use is the percentage of women who reported at least 90 days of use during the latest pregnancy (Table S2). The percentages do not describe dose or iron status and were not compared with the revision. The survey in Bangladesh interviewed ever-married women. No survey: no Demographic and Health Survey with these data ended in 2015–2023."
+      "sutun": ["Country", "2019, 2021 edition", "2019, 2025 edition", "2023, 2025 edition", "2021 edition", "2025 edition", "Latest survey record in the 2025 list", "Year", "Pregnant women with anemia, % (n)"],
+      "ust": [["", 1], ["Prevalence of anemia in pregnancy, % (95% uncertainty interval)", 3], ["Probability of 40% or more in 2019", 2], ["", 1], ["Latest national survey only in the 2021 list", 2]],
+      "satir": {
+        "down": "40% or more in the 2021 edition, below 40% in the 2025 edition",
+        "up": "Below 40% in the 2021 edition, 40% or more in the 2025 edition"
+      },
+      "not": "In all {B3.revision_cross40.both_ui_include_40.n} countries, the uncertainty intervals of both editions include 40%. The probability is approximate and was derived from the value and interval of each edition. Latest survey record: year in which data collection ended in the most recent survey of women in the input list of the 2025 edition. The surveys listed for Indonesia cover only part of the country. Latest national survey only in the 2021 list: most recent national survey with a result for pregnant women (hemoglobin below 110 g/L) that is in the input list of the 2021 edition and not in that of the 2025 edition, with the number of pregnant women (n). In Kyrgyzstan, the survey that is only in the 2021 list (2009) has no result for pregnant women. None: no survey of women is listed. –: no such survey."
+    },
+    "T5": {
+      "no": "Table 5", "dosya": "Table_5_survey_records",
+      "baslik": "Revision of the 2019 prevalence of anemia in pregnancy and change from 2019 to 2023, by survey records in the input lists of the 2021 and 2025 editions of the WHO estimates",
+      "sutun": ["Group of countries", "Countries", "Lowered", "Raised", "Median absolute (quartiles)", "Median absolute (quartiles)", "Revision larger than change"],
+      "ust": [["", 2], ["Revision of the 2019 value", 3], ["Change from 2019 to 2023", 1], ["", 1]],
+      "satir": {
+        "any_record": "A. Survey records for women in the input list of the 2025 edition, national or subnational",
+        "any_record.none": "No record", "any_record.to2019": "Latest record from 2019 or earlier", "any_record.from2020": "Latest record from 2020 or later",
+        "women": "B. National survey records for women in the input lists of the 2021 and 2025 editions",
+        "women.none": "No record in either list", "women.same": "Same records in both lists", "women.added": "Records added, none removed", "women.removed": "Records removed, none added", "women.both": "Records added and removed"
+      },
+      "not": "Values are numbers of countries, except for the medians, which are in percentage points. Revision: 2019 value of the 2025 edition minus the 2019 value of the 2021 edition. Countries with the same value in both editions are in neither count of revisions. Change from 2019 to 2023: both values from the 2025 edition. A record is one survey result for pregnant, non-pregnant, or all women. Added records are only in the list of the 2025 edition, and removed records are only in the list of the 2021 edition. The groups were not compared by tests, because countries are not independent."
     },
     "S1": {
       "no": "Table S1", "dosya": "Table_S01_data_sources", "baslik": "Data sources and number of countries in each analysis",
@@ -94,7 +113,7 @@
         ["Prevalence of anemia in pregnancy", "Modeled percentage of pregnant women aged 15–49 years with a hemoglobin concentration below 110 g/L, anemia of any cause", "%"],
         ["Revision", "Value of a calendar year in the 2025 edition minus the value of the same calendar year in the 2021 edition", "Percentage points"],
         ["Mixed-edition change", "Value four years after the start year in the 2025 edition minus the value of the start year in the 2021 edition. It is the result for a reader who takes the baseline from the 2021 edition and the endpoint from the 2025 edition", "Percentage points"],
-        ["Same-edition change", "Value four years after the start year minus the value of the start year, both from the 2025 edition. For 2011 to 2015 both values come from the 2021 edition, and Tables 2 and S3 also give the change within the 2021 edition", "Percentage points"],
+        ["Same-edition change", "Value four years after the start year minus the value of the start year, both from the 2025 edition. For 2011 to 2015 both values come from the 2021 edition, and Tables 3 and S3 also give the change within the 2021 edition", "Percentage points"],
         ["Difference between the two calculations", "Absolute mixed-edition change minus absolute same-edition change of the same country and start year", "Percentage points"],
         ["Decline, no change, and increase", "Sign of the change calculated from values published with one decimal", "Countries"],
         ["Opposite direction", "Decline in one calculation and increase in the other", "Countries"],
@@ -278,9 +297,9 @@
         ["4", "Inclusion and exclusion", "Countries with values in both editions. Table S1 gives the number of countries in each analysis and the reason why countries are absent from it"],
         ["6", "Quality of the input data", "The surveys behind the WHO estimates were not analyzed. Their records in the 2025 input list are described by year, device, and blood sample (Table S14). Table S15 compares them with the records in the 2021 input list"],
         ["8", "Access to the data", "The list of source files stored with the analysis code (ham_veri_sha256.csv) gives the address, date of access, and SHA-256 value of each file"],
-        ["9, 10", "Overview and steps of the analysis", "Values were read once from the source files and compared in tenths of a percentage point. No value was imputed. Two calculation rules were applied to the same country, start year, and endpoint in a model with a fixed effect for each pair (Table 2)"],
+        ["9, 10", "Overview and steps of the analysis", "Values were read once from the source files and compared in tenths of a percentage point. No value was imputed. Two calculation rules were applied to the same country, start year, and endpoint in a model with a fixed effect for each pair (Table 3)"],
         ["11, 12", "Selection and performance of the estimation model", "Not applicable: described in the WHO method documents. The sensitivity analyses of the comparison are in Table S17"],
-        ["13, 16", "Uncertainty", "The 95% uncertainty intervals are those published by WHO for each edition and year (Table S10). No interval was derived for differences between editions or years. The uncertainty of the comparison is described by intervals clustered by country and by region, country bootstrap, and sign patterns of the six regions (Tables 2 and S3)"],
+        ["13, 16", "Uncertainty", "The 95% uncertainty intervals are those published by WHO for each edition and year (Table S10). No interval was derived for differences between editions or years. The uncertainty of the comparison is described by intervals clustered by country and by region, country bootstrap, and sign patterns of the six regions (Tables 3 and S3)"],
         ["15", "Results by country in a file", "All countries are listed (Tables S10, S13, and S16), and all tables are stored as text and spreadsheet files with the analysis code"],
         ["17", "Interpretation and reasons for changes", "The comparison does not show which edition is closer to the prevalence in the population, and it does not show the reasons for a revision. WHO gives its reasons in the method document of the 2025 edition"],
         ["18", "Limitations", "Discussed in the main text"],
@@ -289,10 +308,10 @@
         ["5, 6, 13", "Setting and participants", "Countries are the units. No individual data were used. Table S1 gives the number of countries in each analysis"],
         ["7, 8, 11", "Variables and data sources", "Definitions of all measures and their sources (Tables S1 and S2)"],
         ["9", "Comparability of the two calculations", "Both calculations use the same countries, start years, and endpoint values and differ only in the edition of the baseline"],
-        ["10", "Study size", "All 193 countries with both editions. Smallest detectable differences are given for country and region clusters (Table 2)"],
-        ["12", "Statistical methods", "Primary model, secondary comparisons with Holm adjustment, exploratory counts, and sensitivity analyses (Tables 2, S5–S9, and S17)"],
+        ["10", "Study size", "All 193 countries with both editions. Smallest detectable differences are given for country and region clusters (Table 3)"],
+        ["12", "Statistical methods", "Primary model, secondary comparisons with Holm adjustment, exploratory counts, and sensitivity analyses (Tables 3, S5–S9, and S17)"],
         ["12, 14", "Missing data", "Countries absent from the 2015 report or from the World Bank archive are named, and the numbers of countries without a survey record or without a survey on supplement use are given (Table S1)"],
-        ["16", "Main results", "Unweighted country means with intervals, and birth-weighted values next to them (Tables 2, S5, and S17)"],
+        ["16", "Main results", "Unweighted country means with intervals, and birth-weighted values next to them (Tables 3, S5, and S17)"],
         ["17", "Other analyses", "Previous change of edition, 2030 target, survey records, and use of iron-containing supplements (Tables S11–S16)"],
         ["19, 22", "Limitations and funding", "Stated in the main text"]
       ],
@@ -362,18 +381,18 @@
   "altyazi": {
     "F1": {
       "no": "Figure 1",
-      "baslik": "Prevalence of anemia in pregnancy in the world and mean absolute four-year change, by edition of the WHO estimates",
-      "metin": "(a) Prevalence of anemia in pregnancy in the world in the 2021 edition (2000–2019) and the 2025 edition (2000–2023). Bands are the 95% uncertainty intervals published by WHO. The arrows show the change from 2019 to 2023, which is {DATA.world.pregnant.mixed_change_2019_2023} percentage points when the 2019 value comes from the 2021 edition and {+DATA.world.pregnant.same_change_2019_2023} percentage points when it comes from the 2025 edition. The uncertainty intervals of the three values overlap ({DATA.world.pregnant.2021ed.2019.ui.low}–{DATA.world.pregnant.2021ed.2019.ui.high}, {DATA.world.pregnant.2025ed.2019.ui.low}–{DATA.world.pregnant.2025ed.2019.ui.high}, and {DATA.world.pregnant.2025ed.2023.ui.low}–{DATA.world.pregnant.2025ed.2023.ui.high}). (b) Mean absolute four-year change in {DATA.countries} countries by start year. Mixed editions: the baseline comes from the 2021 edition and the value four years later from the 2025 edition. 2025 edition only and 2021 edition only: both values come from that edition. Bands are 95% intervals from {%n_boot} country bootstrap samples. These intervals do not include the uncertainty of the WHO estimates. When the difference between mixed editions and 2025 edition only is clustered by region, its interval includes zero for start years 2000–2007 (Table S3). The 2021 edition ends in 2019, so its own four-year change is shown up to start year 2015."
+      "baslik": "Prevalence of anemia in pregnancy in the world and mean absolute four-year change in {DATA.countries} countries, by edition of the WHO estimates",
+      "metin": "(a) World prevalence in the 2021 edition (2000–2019) and the 2025 edition (2000–2023). Bands are the 95% uncertainty intervals published by WHO, and the arrows show the change from 2019 to 2023 with the 2019 value from each edition. (b) Mean absolute four-year change by start year. Mixed editions: the baseline comes from the 2021 edition and the value four years later from the 2025 edition. 2025 edition only and 2021 edition only: both values come from that edition. Bands are 95% intervals from {%n_boot} bootstrap samples of countries and do not include the uncertainty of the WHO estimates. The 2021 edition ends in 2019, so its own four-year change is shown up to start year 2015."
     },
     "F2": {
       "no": "Figure 2",
       "baslik": "Change in the prevalence of anemia in pregnancy from 2019 to 2023 in two calculations with the 2021 and 2025 editions of the WHO estimates, {DATA.countries} countries",
-      "metin": "(a) Each point is a country. The horizontal axis shows the same-edition change, with both values from the 2025 edition. The vertical axis shows the mixed-edition change, with the 2019 value from the 2021 edition and the 2023 value from the 2025 edition. The two axes have different scales. On the dashed line the two changes are equal, and the vertical distance of a point from this line is the revision of the 2019 value. Shaded areas and diamonds mark countries in which the two calculations have opposite directions. Open circles mark the {%n_sifir} countries with no change in one of the calculations. (b) Number of countries with a decline (dark bars), no change (white bars), or an increase (light bars) in each calculation, at three limits. Changes of 0.5 percentage points or less in the second block and of less than 1 percentage point in the third block are counted under no change. Bands connect the same countries in the two calculations, and the colored bands show countries with opposite directions. The directions are opposite in {B2.opposite.n} countries, and in {B2.limit_0_5.opposite.n} of them both changes are more than 0.5 percentage points. For start years 2000–2014, an increase with mixed editions was absent or reversed within the 2025 edition more often than a decline (Table S8). These counts are exploratory and describe published point values. For 2019, the uncertainty intervals of the two editions overlap in every country. Within the 2025 edition, the 2023 value lies inside the 95% uncertainty interval of the 2019 value in {B2.value2023_inside_ui2019.n} of the {DATA.countries} countries."
+      "metin": "(a) Each point is a country. The horizontal axis shows the same-edition change, with both values from the 2025 edition, and the vertical axis shows the mixed-edition change, with the 2019 value from the 2021 edition and the 2023 value from the 2025 edition. The two axes have different scales. On the dashed line the two changes are equal, and the vertical distance of a point from this line is the revision of the 2019 value. Shaded areas and diamonds mark countries in which the two calculations have opposite directions. Open circles mark the {%n_sifir} countries with no change in one of the calculations. (b) Number of countries with a decline (dark bars), no change (white bars), or an increase (light bars) in each calculation, at three limits. Changes of 0.5 percentage points or less in the second block and of less than 1 percentage point in the third block are counted under no change. Bands connect the same countries in the two calculations, and the colored bands show countries with opposite directions. The counts describe published point values."
     },
     "F3": {
       "no": "Figure 3",
       "baslik": "Change in the prevalence of anemia among women aged 15–49 years from 2012 to 2023 by edition of the WHO estimates used for the 2012 value, {D1.countries} countries",
-      "metin": "(a) Each point is a country, and the 2023 value comes from the 2025 edition in both rows. Mixed editions: the 2012 value comes from the 2021 edition. 2025 edition only: both values come from the 2025 edition. Dark points are countries with a decline, light points are all other countries, and the gray area marks a decline. The diamonds and vertical lines show the world. The dashed line shows the global target of a 50% reduction by 2030 from the 2012 baseline. It is shown as a reference, while the points show the change up to 2023. (b) Number of countries with any relative decline and with a relative decline of 10% or more. The solid part of each bar is the number of countries that show this decline in both calculations. This exploratory analysis includes all women aged 15–49 years, pregnant and non-pregnant, and describes published point values. The World Bank archive, which supplied the 2012 values of the 2021 edition, gives no uncertainty intervals, so none are shown."
+      "metin": "(a) Each point is a country, and the 2023 value comes from the 2025 edition in both rows. Mixed editions: the 2012 value comes from the 2021 edition. 2025 edition only: both values come from the 2025 edition. Dark points are countries with a decline, light points are all other countries, and the gray area marks a decline. The diamonds and vertical lines show the world. The dashed line shows the global target of a 50% reduction by 2030 from the 2012 baseline as a reference. (b) Number of countries with any relative decline and with a relative decline of 10% or more. The solid part of each bar is the number of countries that show this decline in both calculations. The values include pregnant and non-pregnant women and are published point values. The archive that supplied the 2012 values of the 2021 edition gives no uncertainty intervals."
     },
     "F4": {
       "no": "Figure 4",

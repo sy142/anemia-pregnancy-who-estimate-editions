@@ -31,7 +31,7 @@ doldur <- function(x) {
 ulke_adi <- function(x) gsub("'", "\u2019", x, fixed = TRUE)
 TABLO_KAYDI <- list()
 
-tablo_yaz <- function(kod, govde, genislik, klasor, yatay = FALSE, punto = 9, sola = 1L, grup = integer(0), birlestir = NULL, son_blok = integer(0), bosluk = 1.5, girinti = FALSE) {
+tablo_yaz <- function(kod, govde, genislik, klasor, yatay = FALSE, punto = 9, sola = 1L, grup = integer(0), birlestir = NULL, son_blok = integer(0), bosluk = 1.5, girinti = FALSE, dikey = NULL, toplam = integer(0)) {
   t <- ETIKET$tablolar[[kod]]
   baslik <- doldur(yazim(t$baslik))
   notu <- doldur(yazim(t$not))
@@ -58,6 +58,7 @@ tablo_yaz <- function(kod, govde, genislik, klasor, yatay = FALSE, punto = 9, so
   f <- set_header_labels(f, values = setNames(as.list(sutun), names(d)))
   if (!is.null(ust)) f <- add_header_row(f, values = ust$ad, colwidths = ust$en, top = TRUE)
   f <- border_remove(f)
+  f <- bold(f, part = "header")
   f <- font(f, fontname = YAZI, part = "all")
   f <- fontsize(f, size = punto, part = "all")
   f <- align(f, align = "center", part = "all")
@@ -80,6 +81,8 @@ tablo_yaz <- function(kod, govde, genislik, klasor, yatay = FALSE, punto = 9, so
   }
   if (girinti) f <- padding(f, i = setdiff(seq_len(nrow(d)), grup), j = 1, padding.left = 8.5)
   for (b in birlestir) f <- merge_at(f, i = b[[1]], j = b[[2]])
+  for (b in dikey) for (j in b[[2]]) f <- merge_at(f, i = b[[1]], j = j)
+  for (i in toplam) f <- hline(f, i = i - 1, border = INCE)
   f <- width(f, j = seq_along(sutun), width = genislik / 2.54)
   f <- set_table_properties(f, layout = "fixed", align = "left", opts_word = list(split = FALSE, keep_with_next = FALSE, repeat_headers = TRUE))
 
