@@ -8,7 +8,7 @@ Difference between the two calculations,Absolute mixed-edition change minus abso
 Opposite direction,Decline in one calculation and increase in the other,Countries
 Not in the same edition,Decline or increase in the mixed-edition calculation that is absent or reversed in the same-edition calculation,Countries
 40% class,"Published value of 40% or more, or below 40%. WHO classifies anemia of any severity in 40% or more of pregnant women as a severe public health problem",Class
-Approximate probability of 40% or more,"Probability from a two-piece normal distribution on the logit scale. The published value is the median, and the lower and upper standard deviations come from the lower and upper limits of the 95% uncertainty interval of the same edition",0–1
+Approximate probability that prevalence was 40% or more,"Probability from a two-piece normal distribution on the logit scale. The published value is the median, and the lower and upper standard deviations come from the lower and upper limits of the 95% uncertainty interval of the same edition",0–1
 Relative change from 2012 to 2023,Change from 2012 to 2023 divided by the 2012 value of the edition used as baseline,%
 Target level for 2030,Half of the 2012 value,%
 Use of iron-containing supplements for at least 90 days,"Percentage of women aged 15–49 years with a live birth (or stillbirth) in the two years before the survey who reported at least 90 days of use during the pregnancy of the most recent one, called the latest pregnancy",%

@@ -1,6 +1,6 @@
 # Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material
 
-Version 1.1.0 (2026-12-27)
+Version 1.1.1 (2026-12-27)
 
 Authors:
 
@@ -124,4 +124,4 @@ The code, tables, and figures are released under the MIT License (`LICENSE`), an
 
 ## How to cite
 
-Sayan S, Yılmaz S, Günal AM. Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material. Version 1.1.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25694700
+Sayan S, Yılmaz S, Günal AM. Editions of the WHO estimates and change in anemia in pregnancy: code, result tables, and supplementary material. Version 1.1.1. Zenodo; 2026. https://doi.org/10.5281/zenodo.25695971
